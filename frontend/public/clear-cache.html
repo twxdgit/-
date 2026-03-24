@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Path - 前端缓存清理工具</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            background: #f9f9f9;
+        }
+
+        .section h2 {
+            color: #555;
+            margin-top: 0;
+        }
+
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #5a6fd8;
+        }
+
+        .danger {
+            background: #e74c3c;
+        }
+
+        .danger:hover {
+            background: #c0392b;
+        }
+
+        .success {
+            background: #27ae60;
+        }
+
+        .success:hover {
+            background: #229954;
+        }
+
+        .result {
+            margin-top: 15px;
+            padding: 10px;
+            border-radius: 5px;
+            display: none;
+        }
+
+        .result.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .result.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .result.info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+
+        pre {
+            background: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #ffeaa7;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🧹 Travel Path 前端缓存清理工具</h1>
+
+        <div class="warning">
+            <h3>⚠️ 注意事项：</h3>
+            <ul>
+                <li>如果景点图片无法显示，请先清理前端缓存</li>
+                <li>清理缓存后需要重新刷新页面才能生效</li>
+                <li>此工具专门用于修复图片显示问题</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🗑️ 清理前端缓存</h2>
+            <p>清理Vue.js应用的localStorage和pinia缓存：</p>
+            <button onclick="clearVueCache()" class="danger">清理Vue应用缓存</button>
+            <button onclick="clearAttractionData()" class="danger">清理景点数据缓存</button>
+            <button onclick="clearAllStorage()" class="danger">清理所有本地存储</button>
+            <div id="clearResult" class="result"></div>
+        </div>
+
+        <div class="section">
+            <h2>🔗 测试后端连接</h2>
+            <p>验证后端API和图片服务是否正常：</p>
+            <button onclick="testBackendAPI()" class="success">测试景点API</button>
+            <button onclick="testImageAPI()" class="success">测试图片API</button>
+            <button onclick="testHealthCheck()" class="success">后端健康检查</button>
+            <div id="apiResult" class="result"></div>
+        </div>
+
+        <div class="section">
+            <h2>🔄 强制刷新应用</h2>
+            <p>清理缓存并重新加载前端应用：</p>
+            <button onclick="forceRefresh()" class="success">强制刷新前端</button>
+            <button onclick="goToHomePage()">返回首页</button>
+            <div id="refreshResult" class="result"></div>
+        </div>
+
+        <div class="section">
+            <h2>📊 缓存状态检查</h2>
+            <button onclick="showCacheStatus()">显示缓存状态</button>
+            <div id="cacheStatus" class="result"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8080/api';
+
+        function showResult(elementId, message, type = 'info') {
+            const element = document.getElementById(elementId);
+            element.innerHTML = message;
+            element.className = `result ${type}`;
+            element.style.display = 'block';
+        }
+
+        function clearVueCache() {
+            try {
+                const vueKeys = [];
+
+                // 查找所有Vue/Pinia相关的缓存键
+                for (let i = 0; i < localStorage.length; i++) {
+                    const key = localStorage.key(i);
+                    if (key && (
+                        key.includes('pinia') ||
+                        key.includes('attractions') ||
+                        key.includes('vue') ||
+                        key.includes('Store') ||
+                        key.includes('persist')
+                    )) {
+                        vueKeys.push(key);
+                    }
+                }
+
+                // 删除找到的缓存
+                vueKeys.forEach(key => {
+                    localStorage.removeItem(key);
+                    sessionStorage.removeItem(key);
+                });
+
+                showResult('clearResult',
+                    `✅ Vue应用缓存已清理！<br>清理的键: ${vueKeys.length > 0 ? vueKeys.join(', ') : '无相关缓存'}`,
+                    'success'
+                );
+            } catch (error) {
+                showResult('clearResult', `❌ 清理Vue缓存失败：${error.message}`, 'error');
+            }
+        }
+
+        function clearAttractionData() {
+            try {
+                const attractionKeys = [];
+
+                // 查找所有景点相关的缓存
+                for (let i = 0; i < localStorage.length; i++) {
+                    const key = localStorage.key(i);
+                    if (key && key.toLowerCase().includes('attraction')) {
+                        attractionKeys.push(key);
+                    }
+                }
+
+                // 删除景点缓存
+                attractionKeys.forEach(key => {
+                    localStorage.removeItem(key);
+                    sessionStorage.removeItem(key);
+                });
+
+                showResult('clearResult',
+                    `✅ 景点数据缓存已清理！<br>清理的键: ${attractionKeys.length > 0 ? attractionKeys.join(', ') : '无景点缓存'}`,
+                    'success'
+                );
+            } catch (error) {
+                showResult('clearResult', `❌ 清理景点缓存失败：${error.message}`, 'error');
+            }
+        }
+
+        function clearAllStorage() {
+            try {
+                const localCount = localStorage.length;
+                const sessionCount = sessionStorage.length;
+
+                localStorage.clear();
+                sessionStorage.clear();
+
+                showResult('clearResult',
+                    `✅ 所有本地存储已清理！<br>清理了 ${localCount} 个localStorage项和 ${sessionCount} 个sessionStorage项`,
+                    'success'
+                );
+            } catch (error) {
+                showResult('clearResult', `❌ 清理存储失败：${error.message}`, 'error');
+            }
+        }
+
+        async function testBackendAPI() {
+            try {
+                const response = await fetch(`${API_BASE}/attractions?page=0&size=1`);
+                if (response.ok) {
+                    const data = await response.json();
+                    if (data.success && data.data.attractions.length > 0) {
+                        const attraction = data.data.attractions[0];
+                        showResult('apiResult',
+                            `✅ 景点API正常！<br>
+                            景点名称: ${attraction.name}<br>
+                            图片路径: ${attraction.imageUrl}<br>
+                            images数组: ${attraction.images[0]}`,
+                            'success'
+                        );
+                    } else {
+                        showResult('apiResult', '⚠️ API返回数据异常', 'error');
+                    }
+                } else {
+                    showResult('apiResult', `❌ API请求失败：${response.status}`, 'error');
+                }
+            } catch (error) {
+                showResult('apiResult', `❌ 网络请求失败：${error.message}`, 'error');
+            }
+        }
+
+        async function testImageAPI() {
+            try {
+                const response = await fetch(`${API_BASE}/images/1.webp`);
+                if (response.ok) {
+                    const contentType = response.headers.get('content-type');
+                    const contentLength = response.headers.get('content-length');
+                    showResult('apiResult',
+                        `✅ 图片API正常！<br>
+                        状态码: ${response.status}<br>
+                        Content-Type: ${contentType}<br>
+                        文件大小: ${contentLength} bytes`,
+                        'success'
+                    );
+                } else {
+                    showResult('apiResult', `❌ 图片API失败：${response.status}`, 'error');
+                }
+            } catch (error) {
+                showResult('apiResult', `❌ 图片请求失败：${error.message}`, 'error');
+            }
+        }
+
+        async function testHealthCheck() {
+            try {
+                const response = await fetch(`${API_BASE}/attractions?page=0&size=1`);
+                const imageResponse = await fetch(`${API_BASE}/images/1.webp`);
+
+                if (response.ok && imageResponse.ok) {
+                    showResult('apiResult', '✅ 后端健康检查通过！API和图片服务都正常工作', 'success');
+                } else {
+                    showResult('apiResult', '⚠️ 后端部分服务异常', 'error');
+                }
+            } catch (error) {
+                showResult('apiResult', `❌ 后端健康检查失败：${error.message}`, 'error');
+            }
+        }
+
+        function forceRefresh() {
+            try {
+                // 先清理缓存
+                clearVueCache();
+
+                // 延迟刷新页面
+                setTimeout(() => {
+                    window.location.reload(true);
+                }, 1000);
+
+                showResult('refreshResult', '🔄 正在强制刷新页面...', 'info');
+            } catch (error) {
+                showResult('refreshResult', `❌ 强制刷新失败：${error.message}`, 'error');
+            }
+        }
+
+        function goToHomePage() {
+            try {
+                // 先清理缓存
+                clearVueCache();
+
+                // 跳转到前端首页
+                setTimeout(() => {
+                    window.location.href = '/';
+                }, 1000);
+
+                showResult('refreshResult', '🏠 正在返回首页...', 'info');
+            } catch (error) {
+                showResult('refreshResult', `❌ 返回首页失败：${error.message}`, 'error');
+            }
+        }
+
+        function showCacheStatus() {
+            try {
+                const cacheInfo = {
+                    localStorage: {},
+                    sessionStorage: {}
+                };
+
+                // 收集localStorage信息
+                for (let i = 0; i < localStorage.length; i++) {
+                    const key = localStorage.key(i);
+                    const value = localStorage.getItem(key);
+                    cacheInfo.localStorage[key] = {
+                        size: value ? value.length : 0,
+                        preview: value ? value.substring(0, 50) + '...' : null
+                    };
+                }
+
+                // 收集sessionStorage信息
+                for (let i = 0; i < sessionStorage.length; i++) {
+                    const key = sessionStorage.key(i);
+                    const value = sessionStorage.getItem(key);
+                    cacheInfo.sessionStorage[key] = {
+                        size: value ? value.length : 0,
+                        preview: value ? value.substring(0, 50) + '...' : null
+                    };
+                }
+
+                const html = `
+                    <h3>📋 当前缓存状态</h3>
+                    <h4>LocalStorage (${Object.keys(cacheInfo.localStorage).length} 项):</h4>
+                    <pre>${JSON.stringify(cacheInfo.localStorage, null, 2)}</pre>
+                    <h4>SessionStorage (${Object.keys(cacheInfo.sessionStorage).length} 项):</h4>
+                    <pre>${JSON.stringify(cacheInfo.sessionStorage, null, 2)}</pre>
+                `;
+
+                showResult('cacheStatus', html, 'info');
+            } catch (error) {
+                showResult('cacheStatus', `❌ 获取缓存状态失败：${error.message}`, 'error');
+            }
+        }
+
+        // 页面加载时自动检查
+        window.onload = function () {
+            console.log('前端缓存清理工具已加载');
+            testHealthCheck();
+        };
+    </script>
+</body>
+
+</html>

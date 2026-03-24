@@ -1,0 +1,86 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.travelpath:travel-path-backend >-----------------
+[INFO] Building travel-path-backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ travel-path-backend ---
+[INFO] Deleting /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/target
+[INFO] 
+[INFO] >>> spring-boot:3.5.0:run (default-cli) > test-compile @ travel-path-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ travel-path-backend ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 204 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ travel-path-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 33 source files with javac [debug release 23] to target/classes
+[INFO] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/DiaryController.java: /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/DiaryController.java uses unchecked or unsafe operations.
+[INFO] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/DiaryController.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ travel-path-backend ---
+[INFO] skip non existing resourceDirectory /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ travel-path-backend ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.5.0:run (default-cli) < test-compile @ travel-path-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.0:run (default-cli) @ travel-path-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.0)
+
+2025-06-08T17:14:52.238+08:00  INFO 95293 --- [           main] com.travelpath.TravelPathApplication     : Starting TravelPathApplication using Java 23.0.2 with PID 95293 (/Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/target/classes started by wiki in /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend)
+2025-06-08T17:14:52.239+08:00  INFO 95293 --- [           main] com.travelpath.TravelPathApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-06-08T17:14:52.479+08:00  INFO 95293 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-06-08T17:14:52.502+08:00  INFO 95293 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 2 JPA repository interfaces.
+2025-06-08T17:14:52.681+08:00  INFO 95293 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-06-08T17:14:52.687+08:00  INFO 95293 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-06-08T17:14:52.687+08:00  INFO 95293 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-06-08T17:14:52.707+08:00  INFO 95293 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-06-08T17:14:52.707+08:00  INFO 95293 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 452 ms
+2025-06-08T17:14:52.748+08:00  INFO 95293 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-06-08T17:14:52.776+08:00  INFO 95293 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-06-08T17:14:52.787+08:00  INFO 95293 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-06-08T17:14:52.886+08:00  INFO 95293 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-06-08T17:14:52.896+08:00  INFO 95293 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-06-08T17:14:52.970+08:00  INFO 95293 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/travelpath user=SA
+2025-06-08T17:14:52.971+08:00  INFO 95293 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-06-08T17:14:52.981+08:00  WARN 95293 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-06-08T17:14:52.988+08:00  INFO 95293 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-06-08T17:14:53.271+08:00  INFO 95293 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-06-08T17:14:53.287+08:00  INFO 95293 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-06-08T17:14:53.419+08:00  INFO 95293 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-06-08T17:14:53.713+08:00  INFO 95293 --- [           main] c.t.service.impl.AttractionServiceImpl   : 成功加载 200 个景点数据。
+2025-06-08T17:14:53.734+08:00  INFO 95293 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+Upload directory is writable: /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/uploads
+2025-06-08T17:14:53.745+08:00  WARN 95293 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-06-08T17:14:53.879+08:00  INFO 95293 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/travelpath'
+2025-06-08T17:14:53.905+08:00  INFO 95293 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-06-08T17:14:53.908+08:00  INFO 95293 --- [           main] com.travelpath.TravelPathApplication     : Started TravelPathApplication in 1.918 seconds (process running for 2.043)
+2025-06-08T17:15:16.899+08:00  INFO 95293 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-06-08T17:15:16.899+08:00  INFO 95293 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-06-08T17:15:16.900+08:00  INFO 95293 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-06-08T17:28:18.194+08:00  INFO 95293 --- [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-06-08T17:28:18.204+08:00  INFO 95293 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-06-08T17:28:18.207+08:00  INFO 95293 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-06-08T17:28:18.210+08:00  INFO 95293 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-06-08T17:28:18.211+08:00  INFO 95293 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

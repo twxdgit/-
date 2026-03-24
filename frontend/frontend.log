@@ -1,0 +1,17 @@
+
+> travel-recommendation@1.0.0 dev
+> vite
+
+Port 3000 is in use, trying another one...
+
+  VITE v4.5.13  ready in 231 ms
+
+  ➜  Local:   http://localhost:3001/
+  ➜  Network: http://10.29.227.117:3001/
+  ➜  press h to show help
+[1m[33m[@vue/compiler-sfc][0m[33m `defineProps` is a compiler macro and no longer needs to be imported.[0m
+
+[1m[33m[@vue/compiler-sfc][0m[33m `defineEmits` is a compiler macro and no longer needs to be imported.[0m
+
+(node:93669) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)

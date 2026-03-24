@@ -1,0 +1,135 @@
+[
+    {
+        "id": 1,
+        "name": "故宫博物院",
+        "type": "scenic",
+        "location": "北京市东城区景山前街4号",
+        "category": "历史古迹",
+        "tags": [
+            "皇家宫殿",
+            "明清历史",
+            "世界文化遗产"
+        ],
+        "description": "北京故宫是中国明清两代的皇家宫殿，旧称紫禁城，是世界上现存规模最大、保存最为完整的木质结构古建筑之一。",
+        "imageUrl": "/images/attractions/gugong.jpg",
+        "openingHours": "08:30-17:00",
+        "ticketPrice": "旺季 60元；淡季 40元",
+        "rating": 4.9,
+        "popularity": 1800,
+        "ratingData": []
+    },
+    {
+        "id": 2,
+        "name": "颐和园",
+        "type": "scenic",
+        "location": "北京市海淀区新建宫门路19号",
+        "category": "皇家园林",
+        "tags": [
+            "昆明湖",
+            "佛香阁",
+            "清代园林"
+        ],
+        "description": "中国清朝时期皇家园林，前身为清漪园，坐落在北京西郊，距城区十五公里，占地约二百九十公顷，与圆明园毗邻。",
+        "imageUrl": "/images/attractions/yiheyuan.jpg",
+        "openingHours": "06:30-18:00",
+        "ticketPrice": "旺季 30元；淡季 20元",
+        "rating": 4.8,
+        "popularity": 1600,
+        "ratingData": []
+    },
+    {
+        "id": 3,
+        "name": "八达岭长城",
+        "type": "scenic",
+        "location": "北京市延庆区G6京藏高速58号出口",
+        "category": "军事防御",
+        "tags": [
+            "世界奇迹",
+            "明长城",
+            "雄伟壮观"
+        ],
+        "description": "八达岭长城位于北京市延庆区军都山关沟古道北口。是中国古代伟大的防御工程万里长城的重要组成部分，是明长城的一个隘口。",
+        "imageUrl": "/images/attractions/badaling.jpg",
+        "openingHours": "07:30-16:30",
+        "ticketPrice": "40元",
+        "rating": 4.7,
+        "popularity": 1700,
+        "ratingData": []
+    },
+    {
+        "id": 101,
+        "name": "北京大学",
+        "type": "school",
+        "location": "北京市海淀区颐和园路5号",
+        "category": "综合大学",
+        "tags": [
+            "未名湖",
+            "博雅塔",
+            "百年学府"
+        ],
+        "description": "北京大学创办于1898年，初名京师大学堂，是中国第一所国立综合性大学，也是当时中国最高教育行政机关。",
+        "imageUrl": "/images/attractions/pku.jpg",
+        "openingHours": "全天开放 (需预约)",
+        "ticketPrice": "免费",
+        "rating": 4.9,
+        "popularity": 1900,
+        "ratingData": []
+    },
+    {
+        "id": 102,
+        "name": "清华大学",
+        "type": "school",
+        "location": "北京市海淀区双清路30号",
+        "category": "综合大学",
+        "tags": [
+            "清华园",
+            "二校门",
+            "水木清华"
+        ],
+        "description": "清华大学的前身清华学堂始建于1911年，校名"清华"源于校址"清华园"地名，是清政府设立的留美预备学校。",
+        "imageUrl": "/images/attractions/tsinghua.jpg",
+        "openingHours": "全天开放 (需预约)",
+        "ticketPrice": "免费",
+        "rating": 4.9,
+        "popularity": 1850,
+        "ratingData": []
+    },
+    {
+        "id": 103,
+        "name": "北京邮电大学",
+        "type": "school",
+        "location": "北京市海淀区西土城路10号",
+        "category": "理工大学",
+        "tags": [
+            "信息黄埔",
+            "通信",
+            "计算机"
+        ],
+        "description": "北京邮电大学是中华人民共和国教育部直属、工业和信息化部共建的全国重点大学，位列国家"双一流"建设高校、"211工程"、"985工程优势学科创新平台"。",
+        "imageUrl": "/images/attractions/bupt.jpg",
+        "openingHours": "全天开放",
+        "ticketPrice": "免费",
+        "rating": 5.0,
+        "popularity": 2000,
+        "ratingData": []
+    },
+    {
+        "id": 104,
+        "name": "北京电影学院",
+        "type": "school",
+        "location": "北京市海淀区西土城路4号",
+        "category": "艺术院校",
+        "tags": [
+            "明星摇篮",
+            "电影",
+            "艺术"
+        ],
+        "description": "北京电影学院是中国唯一、亚洲最大、世界知名的电影专业院校，被誉为"中国电影人才的摇篮"。",
+        "imageUrl": "/images/attractions/bfa.jpg",
+        "openingHours": "全天开放",
+        "ticketPrice": "免费",
+        "rating": 4.8,
+        "popularity": 1500,
+        "ratingData": []
+    }
+]

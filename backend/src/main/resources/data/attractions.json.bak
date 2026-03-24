@@ -1,0 +1,4036 @@
+{
+    "attractions": [
+        {
+            "id": 1,
+            "name": "北京大学",
+            "category": "学校",
+            "description": "北京大学是中国最早成立的国立综合性大学，以自由思想、学术创新和培养国家栋梁之材著称。",
+            "location": "北京市海淀区颐和园路5号",
+            "tags": [
+                "综合大学",
+                "顶尖学府",
+                "知名"
+            ],
+            "images": [
+                "/api/images/1.webp"
+            ],
+            "popularity": 15,
+            "rating": 4.6,
+            "ratingData": [
+                {
+                    "userId": 1,
+                    "rating": 5,
+                    "comment": "学术氛围浓厚，校园环境优美"
+                },
+                {
+                    "userId": 2,
+                    "rating": 4,
+                    "comment": "历史悠久的名校，值得参观"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "故宫博物院",
+            "category": "景点",
+            "description": "故宫是中国明清两代皇宫，现为世界最大的古代宫殿建筑群和重要的文化博物馆。",
+            "location": "北京市东城区景山前街4号",
+            "tags": [
+                "历史文化",
+                "必游",
+                "世界遗产"
+            ],
+            "images": [
+                "/api/images/2.webp"
+            ],
+            "popularity": 28,
+            "rating": 4.8,
+            "ratingData": [
+                {
+                    "userId": 1,
+                    "rating": 5,
+                    "comment": "气势恢宏，历史厚重"
+                },
+                {
+                    "userId": 3,
+                    "rating": 5,
+                    "comment": "世界文化遗产，必须参观"
+                },
+                {
+                    "userId": 4,
+                    "rating": 4,
+                    "comment": "建筑精美，展品丰富"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "清华大学",
+            "category": "学校",
+            "description": "清华大学是中国著名高等学府，以其强大的工科实力和严谨的学风而闻名，在众多学科领域处于领先地位。",
+            "location": "北京市海淀区双清路30号",
+            "tags": [
+                "顶尖学府",
+                "工科强校",
+                "知名"
+            ],
+            "images": [
+                "/api/images/3.webp"
+            ],
+            "popularity": 12,
+            "rating": 4.5,
+            "ratingData": [
+                {
+                    "userId": 2,
+                    "rating": 5,
+                    "comment": "理工科圣地，校园很美"
+                },
+                {
+                    "userId": 5,
+                    "rating": 4,
+                    "comment": "学术水平一流"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "name": "天坛公园",
+            "category": "景点",
+            "description": "天坛是明清两代皇帝祭天、祈谷的场所，是中国古代祭祀建筑的杰作，以其独特的回音壁和祈年殿而闻名。",
+            "location": "北京市东城区天坛东路甲1号",
+            "tags": [
+                "历史文化",
+                "世界遗产",
+                "建筑奇观"
+            ],
+            "images": [
+                "/api/images/4.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 5,
+            "name": "颐和园",
+            "category": "景点",
+            "description": "颐和园是中国现存规模最大、保存最完整的皇家园林，集中国古典园林艺术之大成，是世界著名的旅游胜地。",
+            "location": "北京市海淀区新建宫门路19号",
+            "tags": [
+                "皇家园林",
+                "世界遗产",
+                "风景名胜"
+            ],
+            "images": [
+                "/api/images/5.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 6,
+            "name": "八达岭长城",
+            "category": "景点",
+            "description": "八达岭长城是明代长城的精华地段，地势险要，是中外游客游览长城的首选之地，象征着中华民族的坚强意志。",
+            "location": "北京市延庆区军都山关沟古道北口",
+            "tags": [
+                "世界遗产",
+                "雄伟壮观",
+                "必游"
+            ],
+            "images": [
+                "/api/images/6.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 7,
+            "name": "中国人民大学",
+            "category": "学校",
+            "description": "中国人民大学是一所以人文社会科学为主的综合性研究型全国重点大学，被誉为"中国人文社会科学高等教育的重镇"。",
+            "location": "北京市海淀区中关村大街59号",
+            "tags": [
+                "人文社科",
+                "重点大学",
+                "知名"
+            ],
+            "images": [
+                "/api/images/7.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 8,
+            "name": "明十三陵",
+            "category": "景点",
+            "description": "明十三陵是明朝十三位皇帝的陵墓群，是中国现存规模最大、帝后陵寝最多的一处皇陵建筑群，具有极高的历史和考古价值。",
+            "location": "北京市昌平区十三陵特区办事处",
+            "tags": [
+                "皇陵",
+                "世界遗产",
+                "历史遗迹"
+            ],
+            "images": [
+                "/api/images/8.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 9,
+            "name": "恭王府",
+            "category": "景点",
+            "description": "恭王府是清代规模最大的一座王府，曾是和珅的府邸，后为恭亲王奕訢的府第，以其精美的建筑和园林艺术而著称。",
+            "location": "北京市西城区前海西街17号",
+            "tags": [
+                "王府文化",
+                "古建筑",
+                "热门景点"
+            ],
+            "images": [
+                "/api/images/9.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 10,
+            "name": "什刹海",
+            "category": "景点",
+            "description": "什刹海是北京市内一片开阔的水域，由前海、后海和西海组成，周边有许多王府和名人故居，是体验老北京风情的好去处。",
+            "location": "北京市西城区地安门西大街49号",
+            "tags": [
+                "历史街区",
+                "休闲娱乐",
+                "风景优美"
+            ],
+            "images": [
+                "/api/images/10.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 11,
+            "name": "南锣鼓巷",
+            "category": "景点",
+            "description": "南锣鼓巷是北京最古老的街区之一，保存着完整的元代胡同院落肌理，如今是集小资情调、潮流店铺和传统文化于一体的热门商业街。",
+            "location": "北京市东城区南锣鼓巷胡同",
+            "tags": [
+                "特色胡同",
+                "潮流",
+                "美食"
+            ],
+            "images": [
+                "/api/images/11.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 12,
+            "name": "北京师范大学",
+            "category": "学校",
+            "description": "北京师范大学是中国历史上第一所师范大学，是中国师范教育的摇篮，在教育学、心理学等领域享有盛誉。",
+            "location": "北京市海淀区新街口外大街19号",
+            "tags": [
+                "师范名校",
+                "百年学府",
+                "教育"
+            ],
+            "images": [
+                "/api/images/12.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 13,
+            "name": "雍和宫",
+            "category": "景点",
+            "description": "雍和宫是北京市内最大的藏传佛教寺院，原为清代雍正皇帝的府邸，建筑宏伟，佛像庄严，是重要的宗教活动场所。",
+            "location": "北京市东城区雍和宫大街12号",
+            "tags": [
+                "藏传佛教",
+                "皇家寺院",
+                "宗教圣地"
+            ],
+            "images": [
+                "/api/images/13.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 14,
+            "name": "鸟巢（国家体育场）",
+            "category": "景点",
+            "description": "鸟巢是2008年北京奥运会的主体育场，以其独特的钢结构和宏伟的气势成为北京的新地标，是重要的体育和文化活动场所。",
+            "location": "北京市朝阳区国家体育场南路1号",
+            "tags": [
+                "奥运场馆",
+                "现代建筑",
+                "地标"
+            ],
+            "images": [
+                "/api/images/14.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 15,
+            "name": "水立方（国家游泳中心）",
+            "category": "景点",
+            "description": "水立方是2008年北京奥运会的游泳场馆，以其梦幻般的"水泡"结构而闻名，现已成为集游泳、健身、休闲于一体的多功能中心。",
+            "location": "北京市朝阳区天辰东路11号",
+            "tags": [
+                "奥运场馆",
+                "独特设计",
+                "水上乐园"
+            ],
+            "images": [
+                "/api/images/15.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 16,
+            "name": "中国科学技术馆",
+            "category": "景点",
+            "description": "中国科学技术馆是中国唯一的国家级综合性科技馆，通过丰富的展览和互动体验，向公众普及科学知识，激发科学兴趣。",
+            "location": "北京市朝阳区北辰东路5号",
+            "tags": [
+                "科普教育",
+                "亲子",
+                "互动体验"
+            ],
+            "images": [
+                "/api/images/16.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 17,
+            "name": "北京航空航天大学",
+            "category": "学校",
+            "description": "北京航空航天大学是中国顶尖的理工科大学之一，在航空航天领域具有突出的优势和特色，为国家培养了大量高级科技人才。",
+            "location": "北京市海淀区学院路37号",
+            "tags": [
+                "航空航天",
+                "理工强校",
+                "重点大学"
+            ],
+            "images": [
+                "/api/images/17.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 18,
+            "name": "北京动物园",
+            "category": "景点",
+            "description": "北京动物园是中国开放最早、动物种类最多的动物园之一，饲养着包括大熊猫在内的多种珍稀动物，是市民和游客喜爱的游览地。",
+            "location": "北京市西城区西直门外大街137号",
+            "tags": [
+                "珍稀动物",
+                "亲子",
+                "休闲"
+            ],
+            "images": [
+                "/api/images/18.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 19,
+            "name": "首都博物馆",
+            "category": "景点",
+            "description": "首都博物馆是一座大型现代化综合性博物馆，收藏和展示了北京地区的历史、文物和艺术品，是了解北京历史文化的重要窗口。",
+            "location": "北京市西城区复兴门外大街16号",
+            "tags": [
+                "历史文化",
+                "博物馆",
+                "展览"
+            ],
+            "images": [
+                "/api/images/19.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 20,
+            "name": "798艺术区",
+            "category": "景点",
+            "description": "798艺术区是由旧工厂改造而成的艺术社区，聚集了众多画廊、艺术家工作室和设计公司，是北京当代艺术的重要地标。",
+            "location": "北京市朝阳区酒仙桥路4号",
+            "tags": [
+                "当代艺术",
+                "文化创意",
+                "时尚"
+            ],
+            "images": [
+                "/api/images/20.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 21,
+            "name": "北京理工大学",
+            "category": "学校",
+            "description": "北京理工大学是中国共产党创办的第一所理工科大学，隶属于工业和信息化部，在国防科技领域具有重要地位。",
+            "location": "北京市海淀区中关村南大街5号",
+            "tags": [
+                "理工强校",
+                "国防七子",
+                "重点大学"
+            ],
+            "images": [
+                "/api/images/21.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 22,
+            "name": "圆明园遗址公园",
+            "category": "景点",
+            "description": "圆明园曾是清代著名的皇家园林，被誉为"万园之园"，1860年被英法联军焚毁，现为遗址公园，是重要的爱国主义教育基地。",
+            "location": "北京市海淀区清华西路28号",
+            "tags": [
+                "皇家园林",
+                "历史遗迹",
+                "爱国教育"
+            ],
+            "images": [
+                "/api/images/22.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 23,
+            "name": "景山公园",
+            "category": "景点",
+            "description": "景山公园地处北京城中轴线，曾是明清两代的御苑，园内的万春亭是俯瞰故宫全景和北京城中轴线的最佳地点。",
+            "location": "北京市西城区景山西街44号",
+            "tags": [
+                "皇家园林",
+                "俯瞰故宫",
+                "中轴线"
+            ],
+            "images": [
+                "/api/images/23.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 24,
+            "name": "北海公园",
+            "category": "景点",
+            "description": "北海公园是中国现存历史最悠久、保存最完整的皇家园林之一，以琼华岛上的白塔为标志，是北京市民休闲游玩的好去处。",
+            "location": "北京市西城区文津街1号",
+            "tags": [
+                "皇家园林",
+                "历史悠久",
+                "风景名胜"
+            ],
+            "images": [
+                "/api/images/24.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 25,
+            "name": "中国美术馆",
+            "category": "景点",
+            "description": "中国美术馆是中国唯一的国家造型艺术博物馆，收藏、研究、展示中国近现代艺术家的各类美术作品。",
+            "location": "北京市东城区五四大街一号",
+            "tags": [
+                "美术",
+                "艺术展览",
+                "国家级"
+            ],
+            "images": [
+                "/api/images/25.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 26,
+            "name": "中国人民大学附属中学",
+            "category": "学校",
+            "description": "中国人民大学附属中学是北京市首批示范高中，以其卓越的教学质量和全面的素质教育而闻名全国，是顶尖的中学之一。",
+            "location": "北京市海淀区中关村大街37号",
+            "tags": [
+                "顶尖中学",
+                "示范高中",
+                "知名"
+            ],
+            "images": [
+                "/api/images/26.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 27,
+            "name": "清华大学附属中学",
+            "category": "学校",
+            "description": "清华大学附属中学依托清华大学的优质资源，秉承"自强不息，厚德载物"的校训，是北京市乃至全国的知名中学。",
+            "location": "北京市海淀区中关村北大街",
+            "tags": [
+                "知名中学",
+                "清华系",
+                "教育"
+            ],
+            "images": [
+                "/api/images/27.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 28,
+            "name": "北京大学附属中学",
+            "category": "学校",
+            "description": "北京大学附属中学是北京大学的重要组成部分，拥有优秀的师资力量和先进的教育理念，是培养创新人才的摇篮。",
+            "location": "北京市海淀区大泥湾路甲82号",
+            "tags": [
+                "知名中学",
+                "北大系",
+                "素质教育"
+            ],
+            "images": [
+                "/api/images/28.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 29,
+            "name": "北京市第四中学",
+            "category": "学校",
+            "description": "北京市第四中学是北京市著名的重点中学，历史悠久，以其严谨的学风和高水平的教学质量而备受赞誉。",
+            "location": "北京市西城区西黄城根北街甲2号",
+            "tags": [
+                "顶尖中学",
+                "历史名校",
+                "知名"
+            ],
+            "images": [
+                "/api/images/29.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 30,
+            "name": "北京师范大学附属实验中学",
+            "category": "学校",
+            "description": "北京师范大学附属实验中学是教育部和北师大进行教育改革的实验基地，是北京市首批示范高中校，教学成果丰硕。",
+            "location": "北京市西城区二龙路14号",
+            "tags": [
+                "知名中学",
+                "示范高中",
+                "北师大系"
+            ],
+            "images": [
+                "/api/images/30.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 31,
+            "name": "香山公园",
+            "category": "景点",
+            "description": "香山公园是一座具有山林特色的皇家园林，以秋季的红叶而闻名于世，是北京市民登高赏景的绝佳去处。",
+            "location": "北京市海淀区买卖街40号",
+            "tags": [
+                "皇家园林",
+                "红叶",
+                "登山"
+            ],
+            "images": [
+                "/api/images/31.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 32,
+            "name": "北京植物园",
+            "category": "景点",
+            "description": "北京植物园是集科学研究、科普教育、游览休憩等功能于一体的综合性植物园，园内卧佛寺和曹雪芹纪念馆等人文景观也颇负盛名。",
+            "location": "北京市海淀区香山卧佛寺路",
+            "tags": [
+                "科普教育",
+                "植物",
+                "自然风光"
+            ],
+            "images": [
+                "/api/images/32.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 33,
+            "name": "中央美术学院",
+            "category": "学校",
+            "description": "中央美术学院是中华人民共和国教育部直属的唯一一所高等美术学校，是中国高等美术教育领域具有代表性、引领性和示范性的美术院校。",
+            "location": "北京市朝阳区花家地南街8号",
+            "tags": [
+                "艺术院校",
+                "美术",
+                "顶尖"
+            ],
+            "images": [
+                "/api/images/33.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 34,
+            "name": "北京电影学院",
+            "category": "学校",
+            "description": "北京电影学院是中国唯一、亚洲最大、世界知名的电影专业院校，被誉为"中国电影人才的摇篮"。",
+            "location": "北京市海淀区西土城路4号",
+            "tags": [
+                "艺术院校",
+                "电影",
+                "知名"
+            ],
+            "images": [
+                "/api/images/34.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 35,
+            "name": "中央戏剧学院",
+            "category": "学校",
+            "description": "中央戏剧学院是新中国第一所戏剧教育高等学校，是中国戏剧影视艺术教育的最高学府，培养了大量优秀的戏剧影视人才。",
+            "location": "北京市东城区东棉花胡同39号",
+            "tags": [
+                "艺术院校",
+                "戏剧",
+                "知名"
+            ],
+            "images": [
+                "/api/images/35.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 36,
+            "name": "中国农业大学",
+            "category": "学校",
+            "description": "中国农业大学是全国重点大学，以农学、生命科学、农业工程和食品科学为特色和优势，是中国现代农业高等教育的起源地。",
+            "location": "北京市海淀区清华东路17号",
+            "tags": [
+                "农业",
+                "211工程",
+                "重点大学"
+            ],
+            "images": [
+                "/api/images/36.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 37,
+            "name": "北京外国语大学",
+            "category": "学校",
+            "description": "北京外国语大学是中国共产党创办的第一所外国语高等学校，是培养外事、翻译、经贸、新闻、法律、金融等涉外高素质人才的重要基地。",
+            "location": "北京市海淀区西三环北路2号",
+            "tags": [
+                "语言大学",
+                "外语",
+                "知名"
+            ],
+            "images": [
+                "/api/images/37.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 38,
+            "name": "北京市第八中学",
+            "category": "学校",
+            "description": "北京市第八中学是北京市的一所知名中学，拥有悠久的办学历史和优良的教学传统，注重学生的全面发展。",
+            "location": "北京市西城区学院小街2号",
+            "tags": [
+                "知名中学",
+                "历史悠久",
+                "西城名校"
+            ],
+            "images": [
+                "/api/images/38.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 39,
+            "name": "北京市第五中学",
+            "category": "学校",
+            "description": "北京市第五中学是北京市示范性普通高中，学校历史悠久，师资力量雄厚，为国家培养了大量优秀人才。",
+            "location": "北京市东城区细管胡同13号",
+            "tags": [
+                "知名中学",
+                "示范高中",
+                "东城名校"
+            ],
+            "images": [
+                "/api/images/39.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 40,
+            "name": "北京市第二中学",
+            "category": "学校",
+            "description": "北京市第二中学是北京市示范性高中，其前身可追溯到1724年的清朝左翼宗学，历史底蕴深厚，教学质量优异。",
+            "location": "北京市东城区内务部街15号",
+            "tags": [
+                "知名中学",
+                "历史名校",
+                "示范高中"
+            ],
+            "images": [
+                "/api/images/40.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 41,
+            "name": "中国人民大学附属小学",
+            "category": "学校",
+            "description": "中国人民大学附属小学是北京市乃至全国的著名小学，以其先进的教育理念和卓越的教学质量而享有盛誉。",
+            "location": "北京市海淀区蓝靛厂路18号",
+            "tags": [
+                "知名小学",
+                "海淀名校",
+                "热门"
+            ],
+            "images": [
+                "/api/images/41.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 42,
+            "name": "北京大学附属小学",
+            "category": "学校",
+            "description": "北京大学附属小学依托北京大学的教育资源，注重学生综合素质的培养，是众多家长心目中的理想学校。",
+            "location": "北京市海淀区颐和园路5号",
+            "tags": [
+                "知名小学",
+                "北大系",
+                "优质教育"
+            ],
+            "images": [
+                "/api/images/42.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 43,
+            "name": "北京市海淀区实验小学",
+            "category": "学校",
+            "description": "北京市海淀区实验小学是海淀区的名牌小学，以其高质量的教学和创新的教育模式而著称，是北京市的教育窗口学校。",
+            "location": "北京市海淀区阜成路49号",
+            "tags": [
+                "知名小学",
+                "海淀名校",
+                "示范"
+            ],
+            "images": [
+                "/api/images/43.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 44,
+            "name": "史家胡同小学",
+            "category": "学校",
+            "description": "史家胡同小学是北京市东城区的一所历史名校，以其深厚的文化底蕴和优质的教育资源而闻名，是北京最好的小学之一。",
+            "location": "北京市东城区史家胡同7号",
+            "tags": [
+                "知名小学",
+                "东城名校",
+                "历史悠久"
+            ],
+            "images": [
+                "/api/images/44.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 45,
+            "name": "北京第二实验小学",
+            "category": "学校",
+            "description": "北京第二实验小学是北京市的顶尖小学之一，拥有百年的办学历史，以其"以爱育爱"的教育理念和卓越的办学水平而著称。",
+            "location": "北京市西城区新文化街111号",
+            "tags": [
+                "知名小学",
+                "西城名校",
+                "百年老校"
+            ],
+            "images": [
+                "/api/images/45.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 46,
+            "name": "府学胡同小学",
+            "category": "学校",
+            "description": "府学胡同小学因地处明清两代顺天府学旧址而得名，历史悠久，文化氛围浓厚，是东城区乃至北京市的优质小学。",
+            "location": "北京市东城区府学胡同65号",
+            "tags": [
+                "知名小学",
+                "东城名校",
+                "文化底蕴"
+            ],
+            "images": [
+                "/api/images/46.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 47,
+            "name": "北京景山学校",
+            "category": "学校",
+            "description": "北京景山学校是一所集小学、初中、高中于一体的学校，以其"十年一贯制"的学制和教育改革实验而闻名。",
+            "location": "北京市东城区灯市口大街53号",
+            "tags": [
+                "知名学校",
+                "十年一贯制",
+                "教育改革"
+            ],
+            "images": [
+                "/api/images/47.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 48,
+            "name": "芳草地国际学校",
+            "category": "学校",
+            "description": "芳草地国际学校是中国第一所公办国际学校，以其鲜明的外语教学特色和多元文化环境而著称，招收中外籍学生。",
+            "location": "北京市朝阳区日坛北路1号",
+            "tags": [
+                "国际学校",
+                "双语教学",
+                "知名"
+            ],
+            "images": [
+                "/api/images/48.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 49,
+            "name": "北京天文馆",
+            "category": "景点",
+            "description": "北京天文馆是中国第一座大型天文馆，设有天象厅、展览厅等，是向公众普及天文学知识、进行天文观测的重要场所。",
+            "location": "北京市西城区西直门外大街138号",
+            "tags": [
+                "科普教育",
+                "天文",
+                "亲子"
+            ],
+            "images": [
+                "/api/images/49.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 50,
+            "name": "国家大剧院",
+            "category": "景点",
+            "description": "国家大剧院是中国国家表演艺术中心，其独特的壳体造型和现代化的设施使其成为北京的标志性建筑之一，上演世界顶级的表演艺术。",
+            "location": "北京市西城区西长安街2号",
+            "tags": [
+                "表演艺术",
+                "现代建筑",
+                "地标"
+            ],
+            "images": [
+                "/api/images/50.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 51,
+            "name": "慕田峪长城",
+            "category": "景点",
+            "description": "慕田峪长城风景秀丽，敌楼密集，是明长城的精华所在，素有"万里长城，慕田峪独秀"的美誉。",
+            "location": "北京市怀柔区渤海镇慕田峪村",
+            "tags": [
+                "风景秀丽",
+                "长城",
+                "世界遗产"
+            ],
+            "images": [
+                "/api/images/51.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 52,
+            "name": "周口店北京人遗址",
+            "category": "景点",
+            "description": "周口店遗址是世界上材料最丰富、最系统、最有价值的旧石器时代早期的人类遗址，是"北京人"的发现地。",
+            "location": "北京市房山区周口店大街1号",
+            "tags": [
+                "人类起源",
+                "世界遗产",
+                "考古"
+            ],
+            "images": [
+                "/api/images/52.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 53,
+            "name": "中国国家博物馆",
+            "category": "景点",
+            "description": "中国国家博物馆是世界上单体建筑面积最大的博物馆，集收藏、展览、研究、考古、公共教育、文化交流于一体。",
+            "location": "北京市东城区东长安街16号",
+            "tags": [
+                "综合博物馆",
+                "国家级",
+                "历史艺术"
+            ],
+            "images": [
+                "/api/images/53.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 54,
+            "name": "奥林匹克森林公园",
+            "category": "景点",
+            "description": "奥林匹克森林公园是亚洲最大的城市绿化景观，分为南北两园，是市民运动、休闲和呼吸新鲜空气的"城市绿肺"。",
+            "location": "北京市朝阳区科荟路33号",
+            "tags": [
+                "城市公园",
+                "休闲健身",
+                "免费"
+            ],
+            "images": [
+                "/api/images/54.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 55,
+            "name": "对外经济贸易大学",
+            "category": "学校",
+            "description": "对外经济贸易大学是教育部直属的全国重点大学，以其在国际经济与贸易、法学（国际经济法）、金融学等领域的强大实力而闻名。",
+            "location": "北京市朝阳区惠新东街10号",
+            "tags": [
+                "财经",
+                "重点大学",
+                "国际贸易"
+            ],
+            "images": [
+                "/api/images/55.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 56,
+            "name": "中央财经大学",
+            "category": "学校",
+            "description": "中央财经大学是教育部直属的全国重点大学，被誉为"中国财经管理专家的摇篮"，在金融、会计等领域具有极高的声誉。",
+            "location": "北京市海淀区学院南路39号",
+            "tags": [
+                "财经",
+                "重点大学",
+                "金融"
+            ],
+            "images": [
+                "/api/images/56.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 57,
+            "name": "中国政法大学",
+            "category": "学校",
+            "description": "中国政法大学被誉为"中国法学教育的最高学府"，是中国法学教育、人才培养和科学研究的中心。",
+            "location": "北京市昌平区府学路27号",
+            "tags": [
+                "法学",
+                "重点大学",
+                "政法"
+            ],
+            "images": [
+                "/api/images/57.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 58,
+            "name": "中国传媒大学",
+            "category": "学校",
+            "description": "中国传媒大学被誉为"中国广播电视及传媒人才摇篮"，是信息传播领域知名学府。",
+            "location": "北京市朝阳区定福庄东街一号",
+            "tags": [
+                "传媒",
+                "广电",
+                "艺术"
+            ],
+            "images": [
+                "/api/images/58.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 59,
+            "name": "北京邮电大学",
+            "category": "学校",
+            "description": "北京邮电大学是以信息科技为特色的全国重点大学，被誉为"中国信息科技人才的摇篮"。",
+            "location": "北京市海淀区西土城路10号",
+            "tags": [
+                "信息科技",
+                "211工程",
+                "邮电"
+            ],
+            "images": [
+                "/api/images/59.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 60,
+            "name": "北京交通大学",
+            "category": "学校",
+            "description": "北京交通大学是教育部直属的全国重点大学，以交通科学与技术为特色，在轨道交通领域享有盛誉。",
+            "location": "北京市海淀区上园村3号",
+            "tags": [
+                "交通",
+                "211工程",
+                "理工"
+            ],
+            "images": [
+                "/api/images/60.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 61,
+            "name": "三里屯太古里",
+            "category": "景点",
+            "description": "三里屯太古里是一个开放式的购物街区，汇集了众多时尚潮流品牌、艺术装置和餐饮选择，是北京的时尚地标。",
+            "location": "北京市朝阳区三里屯路19号",
+            "tags": [
+                "时尚潮流",
+                "购物",
+                "美食"
+            ],
+            "images": [
+                "/api/images/61.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 62,
+            "name": "前门大街",
+            "category": "景点",
+            "description": "前门大街是北京著名的商业街，保留了大量的历史建筑和老字号商铺，展现了老北京的商业文化。",
+            "location": "北京市东城区前门大街",
+            "tags": [
+                "历史街区",
+                "老字号",
+                "商业街"
+            ],
+            "images": [
+                "/api/images/62.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 63,
+            "name": "王府井大街",
+            "category": "景点",
+            "description": "王府井大街是北京最有名的商业街之一，拥有多家大型百货商场、老字号店铺和特色小吃街。",
+            "location": "北京市东城区王府井大街",
+            "tags": [
+                "商业街",
+                "购物",
+                "知名"
+            ],
+            "images": [
+                "/api/images/63.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 64,
+            "name": "中国地质大学（北京）",
+            "category": "学校",
+            "description": "中国地质大学（北京）是以地质、资源、环境为主要特色的研究型大学，被誉为"中国地球科学的摇篮"。",
+            "location": "北京市海淀区学院路29号",
+            "tags": [
+                "地质",
+                "211工程",
+                "地球科学"
+            ],
+            "images": [
+                "/api/images/64.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 65,
+            "name": "中国矿业大学（北京）",
+            "category": "学校",
+            "description": "中国矿业大学（北京）是以矿业和安全为特色的全国重点大学，在能源科技领域具有重要影响力。",
+            "location": "北京市海淀区学院路丁11号",
+            "tags": [
+                "矿业",
+                "211工程",
+                "能源"
+            ],
+            "images": [
+                "/api/images/65.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 66,
+            "name": "北京化工大学",
+            "category": "学校",
+            "description": "北京化工大学是教育部直属的全国重点大学，以化学工程与技术为核心，培养了大量高级化工人才。",
+            "location": "北京市朝阳区北三环东路15号",
+            "tags": [
+                "化工",
+                "211工程",
+                "理工"
+            ],
+            "images": [
+                "/api/images/66.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 67,
+            "name": "北京林业大学",
+            "category": "学校",
+            "description": "北京林业大学是教育部直属的全国重点大学，以林学、风景园林学、林业工程、草学和农林经济管理为特色。",
+            "location": "北京市海淀区清华东路35号",
+            "tags": [
+                "林业",
+                "211工程",
+                "生态"
+            ],
+            "images": [
+                "/api/images/67.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 68,
+            "name": "华北电力大学（北京）",
+            "category": "学校",
+            "description": "华北电力大学是教育部直属的全国重点大学，以电力科学与工程为特色，被誉为"电力行业的黄埔军校"。",
+            "location": "北京市昌平区回龙观北农路2号",
+            "tags": [
+                "电力",
+                "211工程",
+                "能源"
+            ],
+            "images": [
+                "/api/images/68.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 69,
+            "name": "北京中医药大学",
+            "category": "学校",
+            "description": "北京中医药大学是唯一进入国家"211工程"建设的高等中医药院校，是培养高层次中医药人才的基地。",
+            "location": "北京市朝阳区北三环东路11号",
+            "tags": [
+                "中医药",
+                "211工程",
+                "医学"
+            ],
+            "images": [
+                "/api/images/69.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 70,
+            "name": "首都医科大学",
+            "category": "学校",
+            "description": "首都医科大学是北京市重点高等院校，拥有众多附属医院和临床医学院，是北京市重要的医学人才培养基地。",
+            "location": "北京市丰台区右安门外西头条10号",
+            "tags": [
+                "医学",
+                "重点院校",
+                "临床"
+            ],
+            "images": [
+                "/api/images/70.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 71,
+            "name": "首都师范大学",
+            "category": "学校",
+            "description": "首都师范大学是北京市重点建设的市属重点大学，为北京市基础教育输送了大量优秀师资。",
+            "location": "北京市海淀区西三环北路105号",
+            "tags": [
+                "师范",
+                "市属重点",
+                "教育"
+            ],
+            "images": [
+                "/api/images/71.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 72,
+            "name": "北京工业大学",
+            "category": "学校",
+            "description": "北京工业大学是北京市属重点大学，是一所以工为主，理、工、经、管、文、法、艺相结合的多科性大学。",
+            "location": "北京市朝阳区平乐园100号",
+            "tags": [
+                "理工",
+                "211工程",
+                "市属重点"
+            ],
+            "images": [
+                "/api/images/72.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 73,
+            "name": "北京语言大学",
+            "category": "学校",
+            "description": "北京语言大学是中国唯一一所以对来华留学生进行汉语、中华文化教育为主要任务的国际型大学，素有"小联合国"之称。",
+            "location": "北京市海淀区学院路15号",
+            "tags": [
+                "语言",
+                "对外汉语",
+                "国际化"
+            ],
+            "images": [
+                "/api/images/73.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 74,
+            "name": "中央民族大学",
+            "category": "学校",
+            "description": "中央民族大学是中国少数民族教育的最高学府，为少数民族地区培养了大量干部和专业人才，特色鲜明。",
+            "location": "北京市海淀区中关村南大街27号",
+            "tags": [
+                "民族",
+                "985工程",
+                "艺术"
+            ],
+            "images": [
+                "/api/images/74.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 75,
+            "name": "北京体育大学",
+            "category": "学校",
+            "description": "北京体育大学是全国重点大学，是中国体育教育、科研、训练和竞赛的指导中心，享有“体育界的最高学府”之美誉。",
+            "location": "北京市海淀区信息路48号",
+            "tags": [
+                "体育",
+                "211工程",
+                "专业"
+            ],
+            "images": [
+                "/api/images/75.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 76,
+            "name": "北京欢乐谷",
+            "category": "景点",
+            "description": "北京欢乐谷是一个大型主题公园，拥有峡湾森林、爱琴港、失落玛雅等七大主题区，提供丰富的游乐设施和表演。",
+            "location": "北京市朝阳区东四环小武基北路",
+            "tags": [
+                "主题公园",
+                "游乐场",
+                "亲子"
+            ],
+            "images": [
+                "/api/images/76.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 77,
+            "name": "世界公园",
+            "category": "景点",
+            "description": "北京世界公园汇集了世界各国的著名建筑微缩景观，让游客可以在一天之内“环游世界”。",
+            "location": "北京市丰台区花乡大葆台158号",
+            "tags": [
+                "微缩景观",
+                "主题公园",
+                "环游世界"
+            ],
+            "images": [
+                "/api/images/77.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 78,
+            "name": "陶然亭公园",
+            "category": "景点",
+            "description": "陶然亭公园是以中国四大名亭之一的陶然亭命名的历史名园，融古典建筑和现代园林艺术为一体。",
+            "location": "北京市西城区太平街19号",
+            "tags": [
+                "历史名园",
+                "休闲",
+                "四大名亭"
+            ],
+            "images": [
+                "/api/images/78.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 79,
+            "name": "紫竹院公园",
+            "category": "景点",
+            "description": "紫竹院公园是一座以竹为景、以水见长的自然式山水园，因园内有明清时期庙宇“福荫紫竹院”而得名。",
+            "location": "北京市海淀区中关村南大街35号",
+            "tags": [
+                "园林",
+                "竹景",
+                "免费"
+            ],
+            "images": [
+                "/api/images/79.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 80,
+            "name": "玉渊潭公园",
+            "category": "景点",
+            "description": "玉渊潭公园以其春季盛开的樱花而闻名，是北京地区著名的赏樱胜地，园内水域宽阔，风景优美。",
+            "location": "北京市海淀区西三环中路10号",
+            "tags": [
+                "樱花",
+                "赏花",
+                "城市公园"
+            ],
+            "images": [
+                "/api/images/80.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 81,
+            "name": "地坛公园",
+            "category": "景点",
+            "description": "地坛公园是明清两代皇帝祭祀“皇地祇神”的场所，是中国现存最大的祭地之坛，每年举办著名的春节庙会。",
+            "location": "北京市东城区安定门外大街",
+            "tags": [
+                "祭地",
+                "皇家坛庙",
+                "庙会"
+            ],
+            "images": [
+                "/api/images/81.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 82,
+            "name": "日坛公园",
+            "category": "景点",
+            "description": "日坛公园是明清两代皇帝祭祀太阳的场所，现为一处环境优美的古典园林，是市民休闲娱乐的好去处。",
+            "location": "北京市朝阳区日坛北路6号",
+            "tags": [
+                "皇家坛庙",
+                "古典园林",
+                "休闲"
+            ],
+            "images": [
+                "/api/images/82.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 83,
+            "name": "月坛公园",
+            "category": "景点",
+            "description": "月坛公园是明清两代皇帝祭祀月亮和天上诸星神的场所，园内植被茂盛，古建筑典雅，环境清幽。",
+            "location": "北京市西城区月坛北街甲6号",
+            "tags": [
+                "皇家坛庙",
+                "古典园林",
+                "清幽"
+            ],
+            "images": [
+                "/api/images/83.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 84,
+            "name": "古观象台",
+            "category": "景点",
+            "description": "北京古观象台是明清两代的皇家天文台，是世界上现存古观象台中保持连续观测最悠久的，陈列着精美的古代天文仪器。",
+            "location": "北京市东城区建国门南大街2号",
+            "tags": [
+                "天文",
+                "古迹",
+                "博物馆"
+            ],
+            "images": [
+                "/api/images/84.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 85,
+            "name": "白云观",
+            "category": "景点",
+            "description": "白云观是道教全真三大祖庭之一，是北京最著名的道教宫观，历史悠久，建筑规模宏大。",
+            "location": "北京市西城区白云观街9号",
+            "tags": [
+                "道教",
+                "宗教圣地",
+                "古建筑"
+            ],
+            "images": [
+                "/api/images/85.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 86,
+            "name": "牛街礼拜寺",
+            "category": "景点",
+            "description": "牛街礼拜寺是北京历史最悠久、规模最宏大的清真寺，是中国式伊斯兰教建筑的典范。",
+            "location": "北京市西城区牛街88号",
+            "tags": [
+                "伊斯兰教",
+                "清真寺",
+                "历史建筑"
+            ],
+            "images": [
+                "/api/images/86.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 87,
+            "name": "法源寺",
+            "category": "景点",
+            "description": "法源寺是北京城内现存历史最悠久的古刹，以其丁香花和深厚的佛教文化底蕴而闻名。",
+            "location": "北京市西城区法源寺前街7号",
+            "tags": [
+                "佛教",
+                "古刹",
+                "丁香"
+            ],
+            "images": [
+                "/api/images/87.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 88,
+            "name": "潭柘寺",
+            "category": "景点",
+            "description": "潭柘寺是北京最古老的寺庙，素有“先有潭柘寺，后有北京城”的民谚，寺内古树名木、殿宇宏伟。",
+            "location": "北京市门头沟区潭柘寺镇",
+            "tags": [
+                "佛教",
+                "古刹",
+                "京郊"
+            ],
+            "images": [
+                "/api/images/88.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 89,
+            "name": "戒台寺",
+            "category": "景点",
+            "description": "戒台寺以其拥有中国最大的佛教戒台而闻名，寺内的古松形态各异，极具特色，有“天下第一坛”之称。",
+            "location": "北京市门头沟区永定镇",
+            "tags": [
+                "佛教",
+                "戒台",
+                "古松"
+            ],
+            "images": [
+                "/api/images/89.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 90,
+            "name": "大观园",
+            "category": "景点",
+            "description": "北京大观园是依据中国古典文学名著《红楼梦》的描述而建造的古典文化园林，再现了书中的经典场景。",
+            "location": "北京市西城区南菜园街12号",
+            "tags": [
+                "红楼梦",
+                "主题园林",
+                "古典文化"
+            ],
+            "images": [
+                "/api/images/90.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 91,
+            "name": "北京自然博物馆",
+            "category": "景点",
+            "description": "北京自然博物馆是中国唯一的国家级自然历史博物馆，系统收藏和展示古生物、动物、植物和人类学等领域的标本。",
+            "location": "北京市东城区天桥南大街126号",
+            "tags": [
+                "自然历史",
+                "恐龙",
+                "科普教育"
+            ],
+            "images": [
+                "/api/images/91.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 92,
+            "name": "中国人民革命军事博物馆",
+            "category": "景点",
+            "description": "中国人民革命军事博物馆是中国第一个综合类军事博物馆，展示了中国共产党领导的军事斗争历程和人民军队建设成就。",
+            "location": "北京市海淀区复兴路9号",
+            "tags": [
+                "军事",
+                "博物馆",
+                "爱国教育"
+            ],
+            "images": [
+                "/api/images/92.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 93,
+            "name": "北京鲁迅博物馆",
+            "category": "景点",
+            "description": "北京鲁迅博物馆是为了纪念和学习鲁迅先生而建立的，馆区包括鲁迅故居和陈列厅，收藏了大量鲁迅的文物资料。",
+            "location": "北京市西城区阜成门内宫门口二条19号",
+            "tags": [
+                "名人故居",
+                "博物馆",
+                "文化"
+            ],
+            "images": [
+                "/api/images/93.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 94,
+            "name": "宋庆龄故居",
+            "category": "景点",
+            "description": "宋庆龄故居是中华人民共和国名誉主席宋庆龄在北京长期居住和工作的地方，是一座典雅的王府花园。",
+            "location": "北京市西城区后海北沿46号",
+            "tags": [
+                "名人故居",
+                "历史建筑",
+                "王府花园"
+            ],
+            "images": [
+                "/api/images/94.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 95,
+            "name": "郭沫若纪念馆",
+            "category": "景点",
+            "description": "郭沫若纪念馆位于什刹海前海西岸的恭王府府邸内，是郭沫若先生在北京的最后居所。",
+            "location": "北京市西城区前海西街18号",
+            "tags": [
+                "名人故居",
+                "文化",
+                "什刹海"
+            ],
+            "images": [
+                "/api/images/95.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 96,
+            "name": "梅兰芳纪念馆",
+            "category": "景点",
+            "description": "梅兰芳纪念馆是一座典型的北京四合院，是京剧大师梅兰芳先生生前最后十年的居所，展示其艺术生涯和生活点滴。",
+            "location": "北京市西城区护国寺街9号",
+            "tags": [
+                "名人故居",
+                "京剧",
+                "四合院"
+            ],
+            "images": [
+                "/api/images/96.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 97,
+            "name": "老舍纪念馆",
+            "category": "景点",
+            "description": "老舍纪念馆位于北京东城区的一座普通四合院内，是作家老舍先生的故居，他在此创作了许多不朽的作品。",
+            "location": "北京市东城区灯市口西街丰富胡同19号",
+            "tags": [
+                "名人故居",
+                "文学",
+                "四合院"
+            ],
+            "images": [
+                "/api/images/97.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 98,
+            "name": "北京警察博物馆",
+            "category": "景点",
+            "description": "北京警察博物馆是中国首家警察博物馆，展示了北京警察发展的历史沿革和警用装备等。",
+            "location": "北京市东城区东交民巷36号",
+            "tags": [
+                "专题博物馆",
+                "警察",
+                "历史"
+            ],
+            "images": [
+                "/api/images/98.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 99,
+            "name": "中国电影博物馆",
+            "category": "景点",
+            "description": "中国电影博物馆是目前世界上最大的国家级电影专业博物馆，是纪念中国电影百年华诞的标志性建筑。",
+            "location": "北京市朝阳区南影路9号",
+            "tags": [
+                "电影",
+                "博物馆",
+                "专业"
+            ],
+            "images": [
+                "/api/images/99.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 100,
+            "name": "北京汽车博物馆",
+            "category": "景点",
+            "description": "北京汽车博物馆是中国第一座汽车博物馆，展示了汽车工业的发展史和国内外各种经典车型。",
+            "location": "北京市丰台区南四环西路126号",
+            "tags": [
+                "汽车",
+                "科技",
+                "专题博物馆"
+            ],
+            "images": [
+                "/api/images/100.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 101,
+            "name": "中华民族园",
+            "category": "景点",
+            "description": "中华民族园（中华民族博物院）是集中国少数民族的传统建筑、民俗风情、歌舞表演、工艺制作以及民族美食为一体的大型民族文化基地。",
+            "location": "北京市朝阳区民族园路1号",
+            "tags": [
+                "民族文化",
+                "民俗",
+                "建筑"
+            ],
+            "images": [
+                "/api/images/101.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 102,
+            "name": "北京国际雕塑公园",
+            "category": "景点",
+            "description": "北京国际雕塑公园是一个以收藏、展示国内外雕塑艺术品为主的综合性园林，是北京市最大的雕塑主题公园。",
+            "location": "北京市石景山区石景山路2号",
+            "tags": [
+                "雕塑",
+                "艺术",
+                "公园"
+            ],
+            "images": [
+                "/api/images/102.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 103,
+            "name": "北京石刻艺术博物馆",
+            "category": "景点",
+            "description": "北京石刻艺术博物馆建于明代真觉寺旧址，以收藏、研究、展示北京地区的石刻文物为主，金刚宝座塔是其核心。",
+            "location": "北京市海淀区西直门外白石桥五塔寺村24号",
+            "tags": [
+                "石刻",
+                "专题博物馆",
+                "真觉寺"
+            ],
+            "images": [
+                "/api/images/103.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 104,
+            "name": "大钟寺古钟博物馆",
+            "category": "景点",
+            "description": "大钟寺古钟博物馆是中国唯一的以收藏、研究、展示古钟和钟铃文化为内容的专题性博物馆，藏有著名的永乐大钟。",
+            "location": "北京市海淀区北三环西路甲31号",
+            "tags": [
+                "古钟",
+                "专题博物馆",
+                "大钟寺"
+            ],
+            "images": [
+                "/api/images/104.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 105,
+            "name": "北京古代建筑博物馆",
+            "category": "景点",
+            "description": "北京古代建筑博物馆是中国第一座收藏、研究和展示中国古代建筑技术、艺术及其发展历史的专题性博物馆，位于先农坛内。",
+            "location": "北京市西城区东经路21号（先农坛内）",
+            "tags": [
+                "古建筑",
+                "博物馆",
+                "先农坛"
+            ],
+            "images": [
+                "/api/images/105.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 106,
+            "name": "北京规划展览馆",
+            "category": "景点",
+            "description": "北京规划展览馆展示了北京城市的历史变迁和未来发展的宏伟蓝图，馆内的北京城市模型令人震撼。",
+            "location": "北京市东城区前门东大街20号",
+            "tags": [
+                "城市规划",
+                "展览",
+                "模型"
+            ],
+            "images": [
+                "/api/images/106.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 107,
+            "name": "中国铁道博物馆",
+            "category": "景点",
+            "description": "中国铁道博物馆分为三个馆区，主馆展示了中国铁路从无到有、从落后到先进的发展历程，收藏有各个时期的机车车辆。",
+            "location": "北京市朝阳区酒仙桥北路1号院北侧",
+            "tags": [
+                "铁路",
+                "火车",
+                "专题博物馆"
+            ],
+            "images": [
+                "/api/images/107.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 108,
+            "name": "中国航空博物馆",
+            "category": "景点",
+            "description": "中国航空博物馆是亚洲规模最大、跻身世界前五的航空博物馆，收藏了大量中国和世界各国的珍贵飞机。",
+            "location": "北京市昌平区小汤山镇",
+            "tags": [
+                "航空",
+                "飞机",
+                "军事"
+            ],
+            "images": [
+                "/api/images/108.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 109,
+            "name": "中国印刷博物馆",
+            "category": "景点",
+            "description": "中国印刷博物馆是世界上最大的印刷专业博物馆，展示了中国古代四大发明之一的印刷术的起源、发展和传承。",
+            "location": "北京市大兴区黄村兴华北路25号",
+            "tags": [
+                "印刷",
+                "四大发明",
+                "专题博物馆"
+            ],
+            "images": [
+                "/api/images/109.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 110,
+            "name": "北京服装学院",
+            "category": "学校",
+            "description": "北京服装学院是中国唯一以服装命名，艺、工、经、管等多学科协调发展的全日制普通高等学校。",
+            "location": "北京市朝阳区和平街北口樱花东路甲2号",
+            "tags": [
+                "服装",
+                "艺术设计",
+                "专业院校"
+            ],
+            "images": [
+                "/api/images/110.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 111,
+            "name": "北京舞蹈学院",
+            "category": "学校",
+            "description": "北京舞蹈学院是中国建立的第一所专业舞蹈院校，被誉为“舞蹈家的摇篮”，是中国舞蹈教育的最高学府。",
+            "location": "北京市海淀区万寿寺路1号",
+            "tags": [
+                "舞蹈",
+                "艺术院校",
+                "专业"
+            ],
+            "images": [
+                "/api/images/111.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 112,
+            "name": "中央音乐学院",
+            "category": "学校",
+            "description": "中央音乐学院是全国重点高等学校，是全国音乐教育、创作、表演和研究中心，也是中国唯一一所艺术类“211工程”建设院校。",
+            "location": "北京市西城区鲍家街43号",
+            "tags": [
+                "音乐",
+                "艺术院校",
+                "211工程"
+            ],
+            "images": [
+                "/api/images/112.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 113,
+            "name": "中国戏曲学院",
+            "category": "学校",
+            "description": "中国戏曲学院是中国戏曲教育的最高学府，以其全面的戏曲专业设置和卓越的教学水平而著称。",
+            "location": "北京市丰台区万泉寺400号",
+            "tags": [
+                "戏曲",
+                "艺术院校",
+                "国粹"
+            ],
+            "images": [
+                "/api/images/113.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 114,
+            "name": "国际关系学院",
+            "category": "学校",
+            "description": "国际关系学院是一所以国际问题和外语教学研究为重点的全国重点大学，培养了众多涉外领域的专业人才。",
+            "location": "北京市海淀区坡上村12号",
+            "tags": [
+                "国际关系",
+                "外语",
+                "重点大学"
+            ],
+            "images": [
+                "/api/images/114.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 115,
+            "name": "北京电子科技学院",
+            "category": "学校",
+            "description": "北京电子科技学院是一所为全国各级党政机关培养信息安全和办公自动化专门人才的普通高等学校。",
+            "location": "北京市丰台区富丰路7号",
+            "tags": [
+                "信息安全",
+                "专业院校",
+                "特殊"
+            ],
+            "images": [
+                "/api/images/115.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 116,
+            "name": "北京物资学院",
+            "category": "学校",
+            "description": "北京物资学院是一所以物流和流通为特色，经济学科为基础，多学科协调发展的北京市属普通高等院校。",
+            "location": "北京市通州区富河大街1号",
+            "tags": [
+                "物流",
+                "财经",
+                "市属院校"
+            ],
+            "images": [
+                "/api/images/116.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 117,
+            "name": "北京工商大学",
+            "category": "学校",
+            "description": "北京工商大学是北京市重点建设的多科性大学，以商科、轻工和食品为特色，在相关领域有较强实力。",
+            "location": "北京市海淀区阜成路33号",
+            "tags": [
+                "商科",
+                "理工",
+                "市属重点"
+            ],
+            "images": [
+                "/api/images/117.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 118,
+            "name": "北方工业大学",
+            "category": "学校",
+            "description": "北方工业大学是一所以工为主、文理兼融，具有学士、硕士、博士培养层次的北京市属多科性大学。",
+            "location": "北京市石景山区晋元庄路5号",
+            "tags": [
+                "工业",
+                "理工",
+                "市属院校"
+            ],
+            "images": [
+                "/api/images/118.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 119,
+            "name": "北京建筑大学",
+            "category": "学校",
+            "description": "北京建筑大学是北京市和住房和城乡建设部共建高校，是北京地区唯一一所建筑类高等学校。",
+            "location": "北京市西城区展览馆路1号",
+            "tags": [
+                "建筑",
+                "土木",
+                "专业院校"
+            ],
+            "images": [
+                "/api/images/119.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 120,
+            "name": "北京农学院",
+            "category": "学校",
+            "description": "北京农学院是北京市属唯一一所高等农林本科院校，以服务首都现代农业和城乡发展为主要办学方向。",
+            "location": "北京市昌平区回龙观镇北农路7号",
+            "tags": [
+                "农业",
+                "市属院校",
+                "园林"
+            ],
+            "images": [
+                "/api/images/120.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 121,
+            "name": "首都经济贸易大学",
+            "category": "学校",
+            "description": "首都经济贸易大学是北京市属重点骨干大学，以经济学、管理学为重要特色和突出优势。",
+            "location": "北京市丰台区花乡张家路口121号",
+            "tags": [
+                "财经",
+                "市属重点",
+                "经济"
+            ],
+            "images": [
+                "/api/images/121.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 122,
+            "name": "中国劳动关系学院",
+            "category": "学校",
+            "description": "中国劳动关系学院是中华全国总工会直属的唯一一所普通本科院校，以劳动关系和工会领域为特色。",
+            "location": "北京市海淀区增光路45号",
+            "tags": [
+                "劳动关系",
+                "工会",
+                "专业院校"
+            ],
+            "images": [
+                "/api/images/122.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 123,
+            "name": "中华女子学院",
+            "category": "学校",
+            "description": "中华女子学院是中华全国妇女联合会所属、教育部批准备案的全国第一所公办全日制本科女子普通高等学校。",
+            "location": "北京市朝阳区育慧东路1号",
+            "tags": [
+                "女子大学",
+                "教育",
+                "特色"
+            ],
+            "images": [
+                "/api/images/123.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 124,
+            "name": "北京联合大学",
+            "category": "学校",
+            "description": "北京联合大学是1985年经教育部批准成立的北京市属综合性大学，以培养适应首都经济社会发展需要的应用型人才为主要目标。",
+            "location": "北京市朝阳区北四环东路97号",
+            "tags": [
+                "综合大学",
+                "市属院校",
+                "应用型"
+            ],
+            "images": [
+                "/api/images/124.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 125,
+            "name": "北京城市学院",
+            "category": "学校",
+            "description": "北京城市学院是新中国第一所实行公有民办体制的新型大学，以其灵活的办学机制和应用型人才培养模式而著称。",
+            "location": "北京市海淀区北四环中路269号",
+            "tags": [
+                "民办高校",
+                "应用型",
+                "综合"
+            ],
+            "images": [
+                "/api/images/125.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 126,
+            "name": "北京石油化工学院",
+            "category": "学校",
+            "description": "北京石油化工学院是北京市属普通高等学校，以服务首都和国家能源、化工产业为主要办学定位。",
+            "location": "北京市大兴区黄村清源北路19号",
+            "tags": [
+                "石油化工",
+                "理工",
+                "市属院校"
+            ],
+            "images": [
+                "/api/images/126.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 127,
+            "name": "首钢工业文化旅游区",
+            "category": "景点",
+            "description": "首钢园由百年工业遗址改造而成，是北京冬奥组委驻地和比赛场馆所在地，集工业风、体育和现代艺术于一体。",
+            "location": "北京市石景山区石景山路68号",
+            "tags": [
+                "工业遗址",
+                "冬奥",
+                "改造"
+            ],
+            "images": [
+                "/api/images/127.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 128,
+            "name": "北京坊",
+            "category": "景点",
+            "description": "北京坊是一个融合了历史建筑与现代设计的商业建筑群，紧邻前门和天安门广场，是体验新旧北京交融的文化地标。",
+            "location": "北京市西城区煤市街廊房头条17号",
+            "tags": [
+                "文化地标",
+                "建筑",
+                "商业区"
+            ],
+            "images": [
+                "/api/images/128.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 129,
+            "name": "五道营胡同",
+            "category": "景点",
+            "description": "五道营胡同紧邻雍和宫，是一条充满文艺气息和异国情调的胡同，聚集了许多特色店铺、咖啡馆和餐厅。",
+            "location": "北京市东城区安定门桥东侧",
+            "tags": [
+                "文艺胡同",
+                "小资",
+                "特色店铺"
+            ],
+            "images": [
+                "/api/images/129.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 130,
+            "name": "烟袋斜街",
+            "category": "景点",
+            "description": "烟袋斜街是北京最古老的一条商业街，位于什刹海前海的东北，以其独特的街巷格局和琳琅满目的小店而闻名。",
+            "location": "北京市西城区地安门外大街",
+            "tags": [
+                "老街",
+                "商业街",
+                "什刹海"
+            ],
+            "images": [
+                "/api/images/130.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 131,
+            "name": "琉璃厂文化街",
+            "category": "景点",
+            "description": "琉璃厂是北京著名的古玩字画、文房四宝集散地，拥有众多百年老店，文化气息浓厚。",
+            "location": "北京市西城区南新华街",
+            "tags": [
+                "古玩",
+                "文化街",
+                "老字号"
+            ],
+            "images": [
+                "/api/images/131.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 132,
+            "name": "马连道茶叶街",
+            "category": "景点",
+            "description": "马连道是华北地区最大的茶叶集散地，被誉为“中国茶叶第一街”，可以品尝和购买到来自全国各地的名茶。",
+            "location": "北京市西城区马连道路",
+            "tags": [
+                "茶叶",
+                "特色街",
+                "市场"
+            ],
+            "images": [
+                "/api/images/132.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 133,
+            "name": "潘家园旧货市场",
+            "category": "景点",
+            "description": "潘家园旧货市场是中国最大的旧货市场，以其丰富的民间工艺品、古玩、字画和收藏品而吸引了大量中外游客。",
+            "location": "北京市朝阳区潘家园路华威里18号",
+            "tags": [
+                "旧货市场",
+                "古玩",
+                "淘宝"
+            ],
+            "images": [
+                "/api/images/133.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 134,
+            "name": "北京展览馆",
+            "category": "景点",
+            "description": "北京展览馆是北京第一座大型、综合性展览馆，其俄罗斯风格的建筑本身就是一大看点，常年举办各种大型展览。",
+            "location": "北京市西城区西直门外大街135号",
+            "tags": [
+                "展览",
+                "俄式建筑",
+                "地标"
+            ],
+            "images": [
+                "/api/images/134.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 135,
+            "name": "正阳门",
+            "category": "景点",
+            "description": "正阳门俗称前门，是明清北京内城的正南门，由城楼和箭楼组成，是老北京城的重要象征。",
+            "location": "北京市东城区前门大街",
+            "tags": [
+                "古建筑",
+                "城楼",
+                "地标"
+            ],
+            "images": [
+                "/api/images/135.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 136,
+            "name": "德胜门箭楼",
+            "category": "景点",
+            "description": "德胜门是明清北京内城的北门之一，现存箭楼，是北京仅存的三座箭楼之一，内部设有古代钱币展览馆。",
+            "location": "北京市西城区德胜门东大街",
+            "tags": [
+                "古建筑",
+                "城楼",
+                "博物馆"
+            ],
+            "images": [
+                "/api/images/136.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 137,
+            "name": "角楼（东南角楼）",
+            "category": "景点",
+            "description": "北京城东南角楼是全国重点文物保护单位，是明代北京城唯一保存至今的角楼，造型独特，雄伟壮观。",
+            "location": "北京市东城区崇文门东大街9号",
+            "tags": [
+                "古建筑",
+                "城楼",
+                "明代"
+            ],
+            "images": [
+                "/api/images/137.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 138,
+            "name": "万寿寺（北京艺术博物馆）",
+            "category": "景点",
+            "description": "万寿寺曾是清代皇家寺庙，素有“京西小故宫”之称，现为北京艺术博物馆所在地，收藏有大量珍贵艺术品。",
+            "location": "北京市海淀区西三环路紫竹桥东北",
+            "tags": [
+                "皇家寺院",
+                "艺术博物馆",
+                "古建筑"
+            ],
+            "images": [
+                "/api/images/138.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 139,
+            "name": "中山公园",
+            "category": "景点",
+            "description": "中山公园原是明清两代的社稷坛，为纪念孙中山先生而改名，园内古树参天，环境典雅。",
+            "location": "北京市东城区中华路4号（天安门西侧）",
+            "tags": [
+                "社稷坛",
+                "皇家坛庙",
+                "纪念"
+            ],
+            "images": [
+                "/api/images/139.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 140,
+            "name": "劳动人民文化宫",
+            "category": "景点",
+            "description": "劳动人民文化宫原是明清两代皇帝祭祀祖先的太庙，是北京保存最完整的明代建筑群之一，建筑宏伟，气氛庄严。",
+            "location": "北京市东城区天安门东侧",
+            "tags": [
+                "太庙",
+                "皇家坛庙",
+                "古建筑"
+            ],
+            "images": [
+                "/api/images/140.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 141,
+            "name": "大栅栏",
+            "category": "景点",
+            "description": "大栅栏是前门外一条著名的商业街，拥有众多中华老字号店铺，是体验老北京市井文化的好去处。",
+            "location": "北京市西城区大栅栏街",
+            "tags": [
+                "商业街",
+                "老字号",
+                "市井文化"
+            ],
+            "images": [
+                "/api/images/141.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 142,
+            "name": "八大胡同",
+            "category": "景点",
+            "description": "八大胡同曾是清末民初北京著名的红灯区，现在是普通民居，但其独特的历史和肌理仍然吸引着人们探寻。",
+            "location": "北京市西城区铁树斜街以南",
+            "tags": [
+                "历史街区",
+                "胡同文化",
+                "争议"
+            ],
+            "images": [
+                "/api/images/142.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 143,
+            "name": "东交民巷",
+            "category": "景点",
+            "description": "东交民巷曾是著名的使馆区，街道两旁有许多风格各异的西洋建筑，是中国近代史的重要见证。",
+            "location": "北京市东城区东交民巷",
+            "tags": [
+                "西洋建筑",
+                "历史街区",
+                "使馆区"
+            ],
+            "images": [
+                "/api/images/143.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 144,
+            "name": "国子监街",
+            "category": "景点",
+            "description": "国子监街因孔庙和国子监坐落于此而得名，是北京仅存的牌楼街，街道两旁槐树成行，古朴宁静。",
+            "location": "北京市东城区安定门内国子监街",
+            "tags": [
+                "历史街区",
+                "牌楼",
+                "孔庙"
+            ],
+            "images": [
+                "/api/images/144.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 145,
+            "name": "孔庙和国子监博物馆",
+            "category": "景点",
+            "description": "孔庙和国子监分别是元明清三代皇帝祭孔和国家最高学府的所在地，二者合一，构成了“左庙右学”的规制。",
+            "location": "北京市东城区国子监街15号",
+            "tags": [
+                "祭孔",
+                "古代教育",
+                "博物馆"
+            ],
+            "images": [
+                "/api/images/145.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 146,
+            "name": "北京民俗博物馆（东岳庙）",
+            "category": "景点",
+            "description": "北京民俗博物馆设在北京东岳庙内，是一座以展示北京地区民俗风情为主题的博物馆，东岳庙本身也是道教重要宫观。",
+            "location": "北京市朝阳区朝阳门外大街141号",
+            "tags": [
+                "民俗",
+                "博物馆",
+                "东岳庙"
+            ],
+            "images": [
+                "/api/images/146.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 147,
+            "name": "北京励志堂严复思想文化展览馆（严复故居）",
+            "category": "景点",
+            "description": "严复故居是近代著名思想家、翻译家严复晚年在北京的住所，现开辟为展览馆，展示其生平与思想。",
+            "location": "北京市东城区米市胡同43号",
+            "tags": [
+                "名人故居",
+                "思想家",
+                "文化"
+            ],
+            "images": [
+                "/api/images/147.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 148,
+            "name": "纪晓岚故居",
+            "category": "景点",
+            "description": "纪晓岚故居是清代大学士、《四库全书》总纂官纪晓岚在北京的住所，是一座保存较好的两进四合院。",
+            "location": "北京市西城区珠市口西大街241号",
+            "tags": [
+                "名人故居",
+                "清代",
+                "四合院"
+            ],
+            "images": [
+                "/api/images/148.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 149,
+            "name": "北京湖广会馆",
+            "category": "景点",
+            "description": "北京湖广会馆是北京现有著名会馆之一，内有大戏楼，是重要的京剧演出场所，孙中山曾在此主持国民党成立大会。",
+            "location": "北京市西城区虎坊路3号",
+            "tags": [
+                "会馆文化",
+                "戏楼",
+                "京剧"
+            ],
+            "images": [
+                "/api/images/149.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 150,
+            "name": "正乙祠戏楼",
+            "category": "景点",
+            "description": "正乙祠戏楼是中国历史上第一座全木结构的室内剧场，被誉为“中国戏楼活化石”，至今仍在进行演出。",
+            "location": "北京市西城区前门西河沿街220号",
+            "tags": [
+                "戏楼",
+                "古建筑",
+                "京剧"
+            ],
+            "images": [
+                "/api/images/150.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 151,
+            "name": "龙潭公园",
+            "category": "景点",
+            "description": "龙潭公园是一座以湖水和龙文化为主题的城市园林，每年春节期间举办的庙会活动非常热闹。",
+            "location": "北京市东城区龙潭路8号",
+            "tags": [
+                "城市公园",
+                "龙文化",
+                "庙会"
+            ],
+            "images": [
+                "/api/images/151.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 152,
+            "name": "朝阳公园",
+            "category": "景点",
+            "description": "朝阳公园是北京市四环以内最大的城市公园，功能齐全，设施现代，是市民休闲、娱乐、运动的综合性场所。",
+            "location": "北京市朝阳区朝阳公园南路1号",
+            "tags": [
+                "城市公园",
+                "综合性",
+                "休闲"
+            ],
+            "images": [
+                "/api/images/152.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 153,
+            "name": "海淀公园",
+            "category": "景点",
+            "description": "海淀公园由原畅春园遗址的一部分改建而成，融合了古典园林的精华与现代公园的时尚，富有科技感。",
+            "location": "北京市海淀区新建宫门路2号",
+            "tags": [
+                "遗址公园",
+                "科技",
+                "现代园林"
+            ],
+            "images": [
+                "/api/images/153.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 154,
+            "name": "将府公园",
+            "category": "景点",
+            "description": "将府公园是一座免费的郊野公园，以其秋季大片的粉黛乱子草和废弃的铁轨而成为网红打卡地。",
+            "location": "北京市朝阳区将台地区",
+            "tags": [
+                "郊野公园",
+                "网红",
+                "免费"
+            ],
+            "images": [
+                "/api/images/154.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 155,
+            "name": "北京西山国家森林公园",
+            "category": "景点",
+            "description": "西山国家森林公园是距离北京市区最近的国家级森林公园，是市民登山健身、呼吸新鲜空气的理想之地。",
+            "location": "北京市海淀区闵庄路与香山南路交叉口西100米",
+            "tags": [
+                "森林公园",
+                "登山",
+                "自然"
+            ],
+            "images": [
+                "/api/images/155.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 156,
+            "name": "百望山森林公园",
+            "category": "景点",
+            "description": "百望山森林公园是太行山余脉进入京城的最后一道山梁，素有“太行前哨第一峰”的美称，植被覆盖率高。",
+            "location": "北京市海淀区黑山扈北口19号",
+            "tags": [
+                "森林公园",
+                "登山",
+                "红叶"
+            ],
+            "images": [
+                "/api/images/156.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 157,
+            "name": "凤凰岭自然风景区",
+            "category": "景点",
+            "description": "凤凰岭风景区以其“京西小黄山”的称号而闻名，山、寺、泉等自然和人文景观丰富，适合登山和礼佛。",
+            "location": "北京市海淀区苏家坨镇凤凰岭路19号",
+            "tags": [
+                "自然风光",
+                "登山",
+                "京郊"
+            ],
+            "images": [
+                "/api/images/157.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 158,
+            "name": "银山塔林风景区",
+            "category": "景点",
+            "description": "银山塔林是辽金时代的寺庙遗址，现存众多古塔，掩映于山林之中，景色壮观而清幽。",
+            "location": "北京市昌平区延寿镇",
+            "tags": [
+                "古塔",
+                "遗址",
+                "风景区"
+            ],
+            "images": [
+                "/api/images/158.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 159,
+            "name": "居庸关长城",
+            "category": "景点",
+            "description": "居庸关是长城沿线著名的关隘，地势险要，是古代北京的重要屏障，关城内外风景秀丽。",
+            "location": "北京市昌平区南口镇居庸关村",
+            "tags": [
+                "长城",
+                "关隘",
+                "雄伟"
+            ],
+            "images": [
+                "/api/images/159.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 160,
+            "name": "红螺寺",
+            "category": "景点",
+            "description": "红螺寺是北京地区著名的佛教寺庙，以其“男雍和，女红螺”的说法而闻名于求姻缘，寺庙环境优美，历史悠久。",
+            "location": "北京市怀柔区红螺东路2号",
+            "tags": [
+                "佛教",
+                "求姻缘",
+                "京郊"
+            ],
+            "images": [
+                "/api/images/160.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 161,
+            "name": "雁栖湖",
+            "category": "景点",
+            "description": "雁栖湖因其是APEC峰会的举办地而闻名，湖光山色，风景优美，是北京郊区重要的休闲度假区。",
+            "location": "北京市怀柔区雁水路3号",
+            "tags": [
+                "自然风光",
+                "APEC会址",
+                "休闲度假"
+            ],
+            "images": [
+                "/api/images/161.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 162,
+            "name": "青龙峡",
+            "category": "景点",
+            "description": "青龙峡是集青山、绿水、古长城于一体的自然风光区，提供蹦极、速降等多种娱乐项目。",
+            "location": "北京市怀柔区怀北镇大水峪村北",
+            "tags": [
+                "自然风光",
+                "峡谷",
+                "娱乐项目"
+            ],
+            "images": [
+                "/api/images/162.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 163,
+            "name": "司马台长城",
+            "category": "景点",
+            "description": "司马台长城是中国唯一一处保留明代原貌的古建筑段，以险、密、奇、巧、全著称，可夜游。",
+            "location": "北京市密云区古北口镇",
+            "tags": [
+                "原貌长城",
+                "险峻",
+                "夜游"
+            ],
+            "images": [
+                "/api/images/163.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 164,
+            "name": "古北水镇",
+            "category": "景点",
+            "description": "古北水镇是依托司马台长城建造的仿古水镇，将北方古村落与江南水乡风情相结合，提供丰富的度假体验。",
+            "location": "北京市密云区古北口镇司马台村",
+            "tags": [
+                "度假小镇",
+                "仿古",
+                "夜景"
+            ],
+            "images": [
+                "/api/images/164.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 165,
+            "name": "云蒙山国家森林公园",
+            "category": "景点",
+            "description": "云蒙山被誉为“北方小黄山”，以其险、秀、奇、雄、野、幽的特色景观而著称，是京郊著名的风景名胜区。",
+            "location": "北京市密云区和怀柔区交界处",
+            "tags": [
+                "森林公园",
+                "登山",
+                "小黄山"
+            ],
+            "images": [
+                "/api/images/165.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 166,
+            "name": "黑龙潭",
+            "category": "景点",
+            "description": "黑龙潭风景区内有三瀑十八潭，山谷幽深，潭水清澈，是京郊著名的避暑和戏水胜地。",
+            "location": "北京市密云区石城镇鹿皮关北面",
+            "tags": [
+                "自然风光",
+                "瀑布",
+                "避暑"
+            ],
+            "images": [
+                "/api/images/166.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 167,
+            "name": "清凉谷",
+            "category": "景点",
+            "description": "清凉谷以其大量的瀑布、潭水和独特的“水晶长城”而闻名，是夏季戏水纳凉的好去处。",
+            "location": "北京市密云区石城镇四合堂地区",
+            "tags": [
+                "自然风光",
+                "戏水",
+                "水晶长城"
+            ],
+            "images": [
+                "/api/images/167.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 168,
+            "name": "石林峡",
+            "category": "景点",
+            "description": "石林峡以其峡谷内的石林地貌和惊险刺激的钛合金飞碟玻璃观景台而吸引了众多游客。",
+            "location": "北京市平谷区黄松峪乡雕窝村",
+            "tags": [
+                "自然风光",
+                "玻璃栈道",
+                "石林"
+            ],
+            "images": [
+                "/api/images/168.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 169,
+            "name": "金海湖",
+            "category": "景点",
+            "description": "金海湖是北京地区水域面积最大的综合性水上娱乐场所，三面环山，风光旖旎。",
+            "location": "北京市平谷区金海湖镇",
+            "tags": [
+                "水上娱乐",
+                "湖光山色",
+                "度假"
+            ],
+            "images": [
+                "/api/images/169.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 170,
+            "name": "京东大峡谷",
+            "category": "景点",
+            "description": "京东大峡谷是集高山、峡谷、湖面、深潭、瀑布为一体的综合性自然风景区，谷内有万亩松林。",
+            "location": "北京市平谷区山东庄镇鱼子山村",
+            "tags": [
+                "自然风光",
+                "峡谷",
+                "登山"
+            ],
+            "images": [
+                "/api/images/170.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 171,
+            "name": "京东大溶洞",
+            "category": "景点",
+            "description": "京东大溶洞是发育于中元古界，距今已有十五亿年历史的古老溶洞，洞内景观奇特，被誉为“天下第一古洞”。",
+            "location": "北京市平谷区黄松峪乡黑豆峪村东侧",
+            "tags": [
+                "溶洞",
+                "地质奇观",
+                "避暑"
+            ],
+            "images": [
+                "/api/images/171.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 172,
+            "name": "十渡风景名胜区",
+            "category": "景点",
+            "description": "十渡是华北地区唯一以岩溶峰林和河谷地貌为特色的自然风景区，有“北方小桂林”之称。",
+            "location": "北京市房山区十渡镇",
+            "tags": [
+                "自然风光",
+                "蹦极",
+                "北方桂林"
+            ],
+            "images": [
+                "/api/images/172.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 173,
+            "name": "坡峰岭",
+            "category": "景点",
+            "description": "坡峰岭以其秋季壮观的红叶景观而闻名，是京郊著名的赏秋胜地，山势平缓，适合徒步。",
+            "location": "北京市房山区周口店镇黄山店村",
+            "tags": [
+                "红叶",
+                "登山",
+                "秋景"
+            ],
+            "images": [
+                "/api/images/173.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 174,
+            "name": "上方山国家森林公园",
+            "category": "景点",
+            "description": "上方山拥有华北地区唯一保存完好的原始次生林，以“九洞十二峰”著称，寺庙、溶洞和森林景观俱佳。",
+            "location": "北京市房山区韩村河镇",
+            "tags": [
+                "森林公园",
+                "溶洞",
+                "佛教"
+            ],
+            "images": [
+                "/api/images/174.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 175,
+            "name": "野鸭湖国家湿地公园",
+            "category": "景点",
+            "description": "野鸭湖是北京唯一的湿地鸟类自然保护区，是众多候鸟迁徙的中转站，观鸟和湿地科普的绝佳地点。",
+            "location": "北京市延庆区康庄镇刘浩营村西",
+            "tags": [
+                "湿地公园",
+                "观鸟",
+                "自然保护区"
+            ],
+            "images": [
+                "/api/images/175.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 176,
+            "name": "龙庆峡",
+            "category": "景点",
+            "description": "龙庆峡被誉为“塞外小漓江”，以其秀丽的山水风光和冬季的冰灯艺术节而闻名。",
+            "location": "北京市延庆区古城村",
+            "tags": [
+                "自然风光",
+                "冰灯",
+                "小漓江"
+            ],
+            "images": [
+                "/api/images/176.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 177,
+            "name": "百里山水画廊",
+            "category": "景点",
+            "description": "百里山水画廊是延庆区的一处大型山水风光游览区，沿白河琉璃河两岸，景色如画，适合自驾游览。",
+            "location": "北京市延庆区千家店镇",
+            "tags": [
+                "自驾游",
+                "自然风光",
+                "山水画廊"
+            ],
+            "images": [
+                "/api/images/177.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 178,
+            "name": "玉渡山",
+            "category": "景点",
+            "description": "玉渡山风景区以其高山草甸、忘忧湖和清幽的自然环境而著称，是京郊理想的露营和避暑之地。",
+            "location": "北京市延庆区张山营镇",
+            "tags": [
+                "高山草甸",
+                "露营",
+                "避暑"
+            ],
+            "images": [
+                "/api/images/178.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 179,
+            "name": "康西草原",
+            "category": "景点",
+            "description": "康西草原是北京境内唯一的自然草原，拥有广阔的草场和特色的蒙古风情，可以骑马、住宿蒙古包。",
+            "location": "北京市延庆区康庄镇",
+            "tags": [
+                "草原",
+                "骑马",
+                "蒙古风情"
+            ],
+            "images": [
+                "/api/images/179.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 180,
+            "name": "世界葡萄博览园",
+            "category": "景点",
+            "description": "世界葡萄博览园是集葡萄品种展示、科普、观光、采摘和体验为一体的主题公园，是2014年世界葡萄大会的会址。",
+            "location": "北京市延庆区张山营镇下芦凤营村村南",
+            "tags": [
+                "主题公园",
+                "葡萄",
+                "科普"
+            ],
+            "images": [
+                "/api/images/180.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 181,
+            "name": "中国延庆世界地质公园",
+            "category": "景点",
+            "description": "延庆世界地质公园范围广大，包含了龙庆峡、千古之谜古崖居、硅化木国家地质公园等众多地质遗迹。",
+            "location": "北京市延庆区",
+            "tags": [
+                "地质公园",
+                "世界级",
+                "自然遗产"
+            ],
+            "images": [
+                "/api/images/181.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 182,
+            "name": "古崖居",
+            "category": "景点",
+            "description": "古崖居是在陡峭的山崖上开凿的众多石室，其开凿年代、用途、主人等至今仍是未解之谜，被称为“千古之谜”。",
+            "location": "北京市延庆区张山营镇东门营村",
+            "tags": [
+                "历史遗迹",
+                "未解之谜",
+                "奇观"
+            ],
+            "images": [
+                "/api/images/182.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 183,
+            "name": "北京警察学院",
+            "category": "学校",
+            "description": "北京警察学院是北京市属普通本科院校，是首都公安队伍的重要人才培养基地。",
+            "location": "北京市昌平区南口镇虎峪路1号",
+            "tags": [
+                "警察",
+                "政法",
+                "市属院校"
+            ],
+            "images": [
+                "/api/images/183.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 184,
+            "name": "北京农商银行研修学院",
+            "category": "学校",
+            "description": "北京农商银行研修学院是北京农商银行的培训和发展中心，专注于金融人才的培养和研究。",
+            "location": "北京市昌平区北清路9号",
+            "tags": [
+                "企业大学",
+                "金融",
+                "培训"
+            ],
+            "images": [
+                "/api/images/184.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 185,
+            "name": "北京汇佳职业学院",
+            "category": "学校",
+            "description": "北京汇佳职业学院是一所民办高等职业院校，以培养现代服务业和文化创意产业的高技能人才为目标。",
+            "location": "北京市昌平区创新路20号",
+            "tags": [
+                "职业学院",
+                "民办",
+                "技能"
+            ],
+            "images": [
+                "/api/images/185.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 186,
+            "name": "北京戏曲艺术职业学院",
+            "category": "学校",
+            "description": "北京戏曲艺术职业学院是北京市唯一一所独立设置的艺术类高等职业院校，培养戏曲、舞蹈、音乐等艺术人才。",
+            "location": "北京市丰台区马家堡东里8号",
+            "tags": [
+                "艺术",
+                "职业学院",
+                "戏曲"
+            ],
+            "images": [
+                "/api/images/186.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 187,
+            "name": "北京财贸职业学院",
+            "category": "学校",
+            "description": "北京财贸职业学院是北京市属高等职业院校，以培养适应现代服务业发展需要的高素质技术技能人才为主。",
+            "location": "北京市通州区北关大街88号",
+            "tags": [
+                "财经",
+                "职业学院",
+                "市属"
+            ],
+            "images": [
+                "/api/images/187.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 188,
+            "name": "北京劳动保障职业学院",
+            "category": "学校",
+            "description": "北京劳动保障职业学院是北京市属公办高等职业院校，主要培养人力资源、社会保障等领域的专业人才。",
+            "location": "北京市朝阳区惠新东街5号",
+            "tags": [
+                "职业学院",
+                "人力资源",
+                "社会保障"
+            ],
+            "images": [
+                "/api/images/188.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 189,
+            "name": "北京青年政治学院",
+            "category": "学校",
+            "description": "北京青年政治学院是北京市属普通高等学校，以培养青年工作、社会工作和学前教育等领域的应用型人才为特色。",
+            "location": "北京市朝阳区花家地街9号",
+            "tags": [
+                "政治",
+                "青年工作",
+                "市属院校"
+            ],
+            "images": [
+                "/api/images/189.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 190,
+            "name": "北京信息职业技术学院",
+            "category": "学校",
+            "description": "北京信息职业技术学院是北京市属普通高等职业院校，是国家示范性高职院校，在电子信息领域具有较强实力。",
+            "location": "北京市朝阳区芳园西路5号",
+            "tags": [
+                "信息技术",
+                "职业学院",
+                "示范校"
+            ],
+            "images": [
+                "/api/images/190.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 191,
+            "name": "北京市第一七一中学",
+            "category": "学校",
+            "description": "北京市第一七一中学是北京市示范性普通高中，以其优异的教学质量和丰富的校园文化活动而闻名。",
+            "location": "北京市东城区和平里北街8号",
+            "tags": [
+                "知名中学",
+                "示范高中",
+                "东城名校"
+            ],
+            "images": [
+                "/api/images/191.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 192,
+            "name": "北京一零一中学",
+            "category": "学校",
+            "description": "北京一零一中学是北京市重点中学和示范性高中，校园环境优美，位于圆明园遗址内，教学成绩卓越。",
+            "location": "北京市海淀区颐和园路11号",
+            "tags": [
+                "顶尖中学",
+                "示范高中",
+                "海淀名校"
+            ],
+            "images": [
+                "/api/images/192.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 193,
+            "name": "北京市中关村中学",
+            "category": "学校",
+            "description": "北京市中关村中学位于中关村高科技园区核心地带，是一所充满创新精神和科技特色的北京市示范性高中。",
+            "location": "北京市海淀区科学院南路甲10号",
+            "tags": [
+                "知名中学",
+                "示范高中",
+                "科技特色"
+            ],
+            "images": [
+                "/api/images/193.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 194,
+            "name": "北京市十一学校",
+            "category": "学校",
+            "description": "北京市十一学校是一所著名的公办完全中学，以其选课走班、综合素质评价等教育改革而闻名全国。",
+            "location": "北京市海淀区玉泉路66号",
+            "tags": [
+                "教育改革",
+                "知名中学",
+                "示范高中"
+            ],
+            "images": [
+                "/api/images/194.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 195,
+            "name": "北京市第八十中学",
+            "category": "学校",
+            "description": "北京市第八十中学是北京市示范性普通高中和朝阳区重点中学，教学质量高，国际教育是其一大特色。",
+            "location": "北京市朝阳区白家庄",
+            "tags": [
+                "知名中学",
+                "示范高中",
+                "朝阳名校"
+            ],
+            "images": [
+                "/api/images/195.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 196,
+            "name": "中央社会主义学院",
+            "category": "学校",
+            "description": "中央社会主义学院是中国共产党领导的统一战线性质的政治学院，是民主党派和无党派人士的联合党校。",
+            "location": "北京市海淀区万寿寺甲4号",
+            "tags": [
+                "政治学院",
+                "统战",
+                "特殊"
+            ],
+            "images": [
+                "/api/images/196.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 197,
+            "name": "国家行政学院",
+            "category": "学校",
+            "description": "国家行政学院（中央党校）是党中央培训全国高中级领导干部和优秀中青年干部的学校，是党中央直属的重要部门。",
+            "location": "北京市海淀区长春桥路6号",
+            "tags": [
+                "干部培训",
+                "党校",
+                "国家级"
+            ],
+            "images": [
+                "/api/images/197.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 198,
+            "name": "北京国家会计学院",
+            "category": "学校",
+            "description": "北京国家会计学院是财政部直属事业单位，主要任务是为中国宏观经济管理部门、大中型企业等培养高级财会和审计人才。",
+            "location": "北京市顺义区天竺地区",
+            "tags": [
+                "会计",
+                "国家级",
+                "高端培训"
+            ],
+            "images": [
+                "/api/images/198.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 199,
+            "name": "中国消防救援学院",
+            "category": "学校",
+            "description": "中国消防救援学院是应急管理部直属的唯一高等院校，是国家综合性消防救援队伍的预备消防军官培养基地。",
+            "location": "北京市昌平区南环西路1号",
+            "tags": [
+                "消防救援",
+                "军事化",
+                "专业院校"
+            ],
+            "images": [
+                "/api/images/199.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        },
+        {
+            "id": 200,
+            "name": "外交学院",
+            "category": "学校",
+            "description": "外交学院是外交部唯一一所直属高校，被誉为“中国外交官的摇篮”，以服务中国外交事业为宗旨。",
+            "location": "北京市西城区展览馆路24号",
+            "tags": [
+                "外交",
+                "重点大学",
+                "专业"
+            ],
+            "images": [
+                "/api/images/200.webp"
+            ],
+            "popularity": 0,
+            "rating": 0.0,
+            "ratingData": [
+                0
+            ]
+        }
+    ]
+}

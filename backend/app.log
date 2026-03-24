@@ -1,0 +1,98 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.travelpath:travel-path-backend >-----------------
+[INFO] Building travel-path-backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ travel-path-backend ---
+[INFO] Deleting /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/target
+[INFO] 
+[INFO] >>> spring-boot:3.5.0:run (default-cli) > test-compile @ travel-path-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ travel-path-backend ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 206 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ travel-path-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 33 source files with javac [debug release 23] to target/classes
+[INFO] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/DiaryController.java: Some input files use unchecked or unsafe operations.
+[INFO] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/DiaryController.java: Recompile with -Xlint:unchecked for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[63,56] cannot find symbol
+  symbol:   method addRating(java.lang.Long,java.lang.Long,java.lang.Integer)
+  location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[66,53] cannot find symbol
+  symbol:   method getAttractionAverageRating(java.lang.Long)
+  location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[85,53] cannot find symbol
+  symbol:   method getAttractionAverageRating(java.lang.Long)
+  location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[86,63] cannot find symbol
+  symbol:   method getAttractionRatings(java.lang.Long)
+  location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[118,60] cannot find symbol
+  symbol:   method getUserRating(java.lang.Long,java.lang.Long)
+  location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[147,30] cannot find symbol
+  symbol:   method deleteRating(java.lang.Long,java.lang.Long)
+  location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[69,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[71,20] cannot find symbol
+  symbol:   class ArrayList
+  location: class com.travelpath.service.impl.AttractionServiceImpl
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[74,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[81,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[89,25] incompatible types: java.util.OptionalDouble cannot be converted to java.util.Optional<java.lang.Double>
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[92,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[99,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[105,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[111,5] method does not override or implement a method from a supertype
+[INFO] 15 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.047 s
+[INFO] Finished at: 2025-06-08T18:10:02+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project travel-path-backend: Compilation failure: Compilation failure: 
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[63,56] cannot find symbol
+[ERROR]   symbol:   method addRating(java.lang.Long,java.lang.Long,java.lang.Integer)
+[ERROR]   location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[66,53] cannot find symbol
+[ERROR]   symbol:   method getAttractionAverageRating(java.lang.Long)
+[ERROR]   location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[85,53] cannot find symbol
+[ERROR]   symbol:   method getAttractionAverageRating(java.lang.Long)
+[ERROR]   location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[86,63] cannot find symbol
+[ERROR]   symbol:   method getAttractionRatings(java.lang.Long)
+[ERROR]   location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[118,60] cannot find symbol
+[ERROR]   symbol:   method getUserRating(java.lang.Long,java.lang.Long)
+[ERROR]   location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/controller/AttractionController.java:[147,30] cannot find symbol
+[ERROR]   symbol:   method deleteRating(java.lang.Long,java.lang.Long)
+[ERROR]   location: variable attractionService of type com.travelpath.service.AttractionService
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[69,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[71,20] cannot find symbol
+[ERROR]   symbol:   class ArrayList
+[ERROR]   location: class com.travelpath.service.impl.AttractionServiceImpl
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[74,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[81,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[89,25] incompatible types: java.util.OptionalDouble cannot be converted to java.util.Optional<java.lang.Double>
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[92,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[99,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[105,5] method does not override or implement a method from a supertype
+[ERROR] /Users/wiki/Desktop/文档/Travel Path/Travel-Path/backend/src/main/java/com/travelpath/service/impl/AttractionServiceImpl.java:[111,5] method does not override or implement a method from a supertype
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
